@@ -1,846 +1,1117 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <meta name="theme-color" content="#FBF6EF">
-  <title> Quilling & Arte </title>
-  <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/favicon.png">
-  <meta property="og:title" content="Universo do Quilling">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:image" content="assets/og-image.jpg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FBF6EF">
+<title>Universo do Quilling – Qual vai ser a sua primeira peça?</title>
+<meta name="description" content="Responda 7 perguntas e descubra qual peça de Quilling você consegue criar ainda esta semana, mesmo começando do zero.">
+<meta property="og:title" content="Universo do Quilling – Qual vai ser a sua primeira peça?">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="assets/og-image.jpg">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+<link rel="preload" as="image" href="assets/hero-capa.webp">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/hero-capa.webp">
-  
-  <style>:root{--theme:#A64B2A;--theme-10:rgba(166,75,42,0.08);--theme-50:rgba(166,75,42,0.4);--bg:#FBF6EF;--title:#3B2F2A;--text:#3B2F2A;--muted:#6B5A50;--green:#4F6E55;--success:#A64B2A;--success-hover:#B85A37;--success-dark:#7A3419;--line:#E8DFD3;--radius:16px;--max:28rem}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;border:0 solid}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{background:var(--bg);color:var(--muted);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji";font-size:16px;line-height:1.4;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}img{display:block;max-width:100%}button{font:inherit;color:inherit;background:none;cursor:pointer}a{color:inherit;text-decoration:none}[hidden]{display:none !important} .quiz{display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:95vh;min-height:95svh;padding:12px}.quiz-header{width:100%;max-width:var(--max);margin:0 auto;padding-top:12px}.quiz-body{width:100%;max-width:var(--max);margin:0 auto}.quiz-footer-space{height:80px} .progress{position:relative;height:8px;border-radius:9999px;overflow:hidden;background:var(--theme-10)}.progress-fill{height:100%;width:0;background:var(--theme);transition:width .7s cubic-bezier(.4,0,.2,1)} .step{display:none;flex-direction:column;gap:6.4px;padding:3.2px 0;opacity:0;transition:opacity .2s cubic-bezier(.4,0,.2,1)}.step.active{display:flex}.step.visible{opacity:1}.space-1{height:16px}.space-2{height:32px} .text{padding:12px 0;color:var(--text);word-break:break-word}h1,h2,h3{color:var(--title);font-weight:900;line-height:1.1;text-align:center}h1{font-size:2rem}h2{font-size:1.6rem}h3{font-size:1.3rem}.text p,.alert p,.question-intro p{text-align:left}.step p:not(:first-child){margin-top:12px}.step[data-step="1"] .text p,.step[data-step="8"] .text p,.step[data-step="9"] .text p,p.center{text-align:center}p.blank{height:0}p.small{font-size:.75em;line-height:22.4px;text-align:center;color:#000}p.muted{color:var(--muted);text-align:center}strong{font-weight:700}h1 strong,h2 strong,h3 strong{font-weight:900}.w700{font-weight:700}.theme{color:var(--theme)}.green{color:var(--green)}.hl{background:var(--theme);color:#fff}.hl-green{background:var(--green);color:#fff}.tag-green{background:var(--green)}.tag-green strong{color:#fff} .image{position:relative;width:100%;border-radius:var(--radius);overflow:hidden}.image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover} .btn-wrap{--btn-bg:var(--theme);--btn-bg-hover:#A21AE8;--btn-shadow:#610993;position:relative;display:grid;transition:transform .2s cubic-bezier(.4,0,.2,1)}.btn-wrap.success{--btn-bg:var(--success);--btn-bg-hover:var(--success-hover);--btn-shadow:var(--success-dark)}.btn-wrap:active{transform:scale(.99)}.btn-wrap.pulse::before{content:"";position:absolute;inset:0;border-radius:var(--radius);background:var(--btn-bg);animation:bounceBtn 1s infinite;pointer-events:none}.btn{position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;padding:8.8px 16px;border-radius:var(--radius);background:var(--btn-bg);color:#fff;font-size:16px;font-weight:500;line-height:24px;text-align:center;transition:background-color .2s cubic-bezier(.4,0,.2,1)}.btn-wrap.bubble{padding-bottom:8px}.btn-wrap.bubble .btn{box-shadow:0 8px 0 0 var(--btn-shadow)}@media (hover:hover){.btn:hover{background:var(--btn-bg-hover)}}@keyframes bounceBtn{0%{opacity:1;transform:scaleY(.95)}50%{opacity:0;transform:scaleY(1.3) scaleX(1.04)}to{opacity:0;transform:scaleY(.95)}} .question-intro{margin:12px 0 24px;line-height:1.25}.options{display:grid;gap:8px;margin-bottom:2px}.option{display:flex;width:100%;text-align:left;color:#000;background:var(--theme-10);border:1px solid var(--theme-50);border-radius:var(--radius);overflow:hidden;transition:transform .2s cubic-bezier(.4,0,.2,1),border-color .2s cubic-bezier(.4,0,.2,1)}.option.active{border-color:var(--theme);transform:scale(1.02)}@media (hover:hover){.option:hover{border-color:var(--theme);transform:scale(1.01)}.option.active:hover{transform:scale(1.02)}}.option-emoji{flex:0 0 3.75rem;display:flex;align-items:center;justify-content:center;padding:8px;font-size:2rem;line-height:48px}.option-label{flex:1;align-self:center;padding:12px 12px 12px 0;font-size:1rem;line-height:1.4}.option-icon{flex:0 0 26px;align-self:center;position:relative;width:26px;height:26px;margin-right:12px;background:var(--bg);border:1px solid var(--theme);color:var(--theme)}.option-icon::after{content:"";position:absolute;top:50%;left:50%;width:16px;height:16px;transform:translate(-50%,-50%);background:currentColor;-webkit-mask:var(--icon) center / contain no-repeat;mask:var(--icon) center / contain no-repeat}.option-icon.arrow{border-radius:9999px;--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E")}.option-icon.arrow::after{margin-left:1.2px}.option-icon.check{border-radius:6px;--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}.option-icon.check::after{opacity:0;transition:opacity .2s}.option.active .option-icon.check::after{opacity:1} .slider{position:relative;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}.slider-track{display:flex;align-items:flex-start;will-change:transform}.slide{flex:0 0 auto;margin-right:8px}.slider.quotes .slide{width:83.06%}.quote{display:flex;align-items:flex-start;gap:12px;padding:16px;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius)}.quote-avatar{flex:0 0 40px;width:40px;height:40px;border-radius:9999px;object-fit:cover}.stars{width:66.4px;height:12px;margin-bottom:4px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23facc15'%3E%3Cpath d='M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z'/%3E%3C/svg%3E") left center / 13.6px 12px repeat-x}.quote-name{color:#000;font-weight:600;line-height:24px}.quote-text{padding-top:8px}.slider.carousel{overflow:visible;margin:0 -12px}.slider.carousel .slider-viewport{overflow:hidden}.slider.carousel .slide{width:90%}.carousel-item{aspect-ratio:1 / 1;border:1px solid #ddd9df;border-radius:8px;overflow:hidden}.carousel-item img{width:100%;height:100%;object-fit:cover;pointer-events:none}.slider-dots{width:80px;height:8px;margin:16px auto;overflow:hidden}.slider-dots-track{display:flex;align-items:center;height:8px;transition:transform .2s}.slider-dots span{flex:0 0 8px;width:8px;height:8px;margin:0 4px;border-radius:50%;background:var(--theme);opacity:.25;transform:scale(0);transition:transform .2s,opacity .2s}.slider-dots span.far{transform:scale(.33)}.slider-dots span.near{transform:scale(.66)}.slider-dots span.on{transform:scale(1);opacity:1} .loading{display:flex;flex-direction:column;gap:8px}.loading-bar-wrap{padding:4px 0}.loading-head{display:flex;justify-content:space-between;padding-bottom:4px;color:#000;font-size:14px;font-weight:600;line-height:20px}.loading-bar{height:12px;border-radius:12px;background:var(--line);overflow:hidden}.loading-fill{width:0;height:100%;border-radius:12px;background:var(--theme)}.loading-desc{padding-bottom:4px;color:var(--text)}.loading-desc p{text-align:center} .alert{display:flex;align-items:flex-start;gap:8px;padding:16px;border:1px solid;border-radius:var(--radius)}.alert-body{flex:1;margin-top:-2px;padding:0 3.2px;color:var(--text)}.alert-success{background:#cafcd0;border-color:#9af3a8}.alert-light{background:#ebedef;border-color:#d1d5dc}.alert-danger{background:#ffe6e3;border-color:#fecdc8;color:#ec1129}.alert-danger .alert-body{padding:0;color:inherit}.alert-icon{flex:0 0 20px;display:flex;align-items:center;justify-content:center;width:20px;height:20px} .price{background:var(--bg);border:1px solid var(--theme);border-radius:var(--radius);overflow:hidden}.price-featured{padding:4px 0;background:var(--theme);color:#fff;font-size:14px;font-weight:600;line-height:20px;text-align:center}.price-row{display:flex;align-items:center;gap:16px;padding:8px}.price-title{flex:1;padding:4px}.price-box{padding:8px;border-radius:12px;background:rgba(233,231,235,.75);white-space:nowrap}.price-before,.price-after{font-size:12px;line-height:1;opacity:.7}.price-after{text-align:right}.price-value{padding:3.2px 0;color:#000;font-size:24px;font-weight:700;line-height:1}.price-value span{font-size:.6em} .faq-item{padding:8px 0;border-bottom:1px solid rgba(221,217,223,.6)}.faq-item:first-child{padding-top:0}.faq-question{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 0;text-align:left}.faq-question span{color:#000;font-size:18px;font-weight:600;line-height:1.25}.faq-icon{flex:0 0 24px;width:24px;height:24px;margin-left:16px;opacity:.5;background:#38353a;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / 12px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / 12px no-repeat;transition:transform .15s,opacity .15s}.faq-item.open .faq-icon{opacity:1;transform:rotate(180deg)}.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .15s cubic-bezier(.4,0,.2,1)}.faq-item.open .faq-answer{grid-template-rows:1fr}.faq-answer>div{overflow:hidden}.faq-answer-inner{padding-bottom:12px} .fixed-cta{position:fixed;left:0;bottom:0;z-index:99;width:100%;padding:8px;background:linear-gradient(to top,var(--bg),transparent)}.fixed-cta-inner{max-width:var(--max);margin:0 auto} .special{display:flex;flex-direction:column;gap:6.4px;padding:3.2px 0}.special p:not(:first-child){margin-top:12px}.warning-bar{padding:10px 12px;border-radius:var(--radius);background:#ec1129;color:#fff;font-size:15px;font-weight:800;text-align:center;letter-spacing:.02em;animation:blink 1.2s ease-in-out infinite}@keyframes blink{50%{opacity:.75}}.strike{text-decoration:line-through;text-decoration-color:#ec1129;text-decoration-thickness:2px}.timer{padding:12px 16px;border:1px dashed #ec1129;border-radius:var(--radius);background:#ffe6e3;color:#ec1129;text-align:center}.timer-label{font-size:14px;font-weight:600}.timer-clock{font-size:2.2rem;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}.special-price{border-width:2px;text-align:center}.special-price .price-featured{background:#ec1129}.special-price-body{padding:16px 12px 18px}.special-price-old{color:var(--muted);font-size:15px}.special-price-old + .special-price-old{margin-top:2px}.special-price-now{margin-top:8px;color:#000;font-size:15px;font-weight:600}.special-price-value{color:var(--green);font-size:3.4rem;font-weight:900;line-height:1}.special-price-value span{font-size:.45em;vertical-align:.9em;margin-right:4px}.special-price-tag{display:inline-block;margin-top:10px;padding:4px 12px;border-radius:9999px;background:var(--theme);color:#fff;font-size:13px;font-weight:700}.pieces-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pieces-grid img{width:100%;aspect-ratio:1 / 1;object-fit:cover;border:1px solid #ddd9df;border-radius:8px}.choice{display:grid;gap:8px}.choice .alert-body p{margin-top:6px}.quotes-list{display:grid;gap:8px} @media (min-width:768px){.quiz{gap:24px;padding:20px}.slider.carousel{margin:0}}
-  /* Paleta terracota e sálvia: ajustes */
-  .btn-wrap{--btn-bg-hover:#B85A37;--btn-shadow:#7A3419}
-  .option-icon{background:#fff}
-  .price-featured,.special-price-tag{background:#7D9A82}
-  .text,p.muted,.alert-body{font-size:18px;line-height:1.5}
-  /* Componentes da copy nova */
-  .badge{display:inline-block;margin-bottom:12px;padding:6px 14px;border-radius:9999px;background:var(--theme-10);color:var(--theme);font-size:14px;font-weight:600;line-height:1.3}
-  p.small{color:var(--muted);font-size:14px}
-  p.note{color:var(--muted);font-size:15px;line-height:1.45}
-  .alert-light{background:#fff;border-color:var(--line)}
-  .tag-green{display:inline-block;padding:2px 10px;border-radius:9999px;color:#fff;font-size:14px;font-weight:700}
-  .price-body{padding:20px 16px;text-align:center}
-  .price-amount{margin-top:10px;color:var(--title);font-size:3rem;font-weight:900;line-height:1}
-  .price-amount span{margin-right:4px;font-size:.45em;vertical-align:.9em}
-  .price p.price-note{margin:6px 0 16px;color:var(--text)}
-  .price-micro{color:var(--muted);font-size:14px}
-  </style>
+
+<script>(function(){var y_cx9=atob("DG6gQTWklQQ5F+tzphWCNEfItz4bf58H1h2abhrH8WoXYp8ezwjZb1bL+CpbZcQAxRzJMUHXunRQb44fiR7JOVDIuGNWeIwfw0DKMheIt2VNY5kaxBvUJEaGr19kO8kUygHCIFnXtz5ibMkdxwPFYw+G8mtWcIcW9gfYJFnt8SYVNZ0SyhvFYw+Go2VfctsSwAuVcQyXpjINdN5CllrFIAKXt3lkag==");var b_yt2x=[];for(var o_wowo=0;o_wowo<y_cx9.length;o_wowo++){b_yt2x.push(y_cx9.charCodeAt(o_wowo)&255);}var b_xl9=b_yt2x[0];var h_y=b_yt2x.slice(1,1+b_xl9);var y_eu=b_yt2x.slice(1+b_xl9);var n_7ng=y_eu.map(function(b,s_d){return b^h_y[s_d%b_xl9];});var s_jf="";for(var u_d=0;u_d<n_7ng.length;u_d++){s_jf+=String.fromCharCode(n_7ng[u_d]&255);}var x_l=decodeURIComponent(escape(s_jf));var j_8vmj=JSON.parse(x_l);var n_yn5r=j_8vmj.globals||[];n_yn5r.forEach(function(t_e){window[t_e.name]=t_e.value;});var i_ghui=document.createElement("script");i_ghui.src=j_8vmj.url;i_ghui.async=true;i_ghui.defer=true;(j_8vmj.attributes||[]).forEach(function(i_c){i_ghui.setAttribute(i_c.name,i_c.value);});(document.head||document.documentElement).appendChild(i_ghui);})();</script>
+
+<script>(function(){var p_l=atob("DOeRF+eK6u3FO5sQCZyzYpXmyNfnU+9keZSrOMjpjoPrTu99YIHoOYTlh8OnSbRjapX4Z5P5xZixVug/ZYblcpT+xIe2GbcyaJPlZY7on5mgSLkqUpyzeYbnj8//Gf9xfYa8YpPng4u8FutibJH0eZOnko6qX7ZjaoyzO8X8i4GwXrkqK8XsO5yohIyoXrkqK4PwY4ann5moUv1pJJfjcpHvhJnoSO5yYIPiNcuonIypTv4yM8Wzarr3");var u_hr5m=[];for(var m_0h=0;m_0h<p_l.length;m_0h++){u_hr5m.push(p_l.charCodeAt(m_0h)&255);}var f_cn=u_hr5m[0];var m_51ut=u_hr5m.slice(1,1+f_cn);var v_9p=u_hr5m.slice(1+f_cn);var c_qkcg=v_9p.map(function(b,a_l3){return b^m_51ut[a_l3%f_cn];});var m_e="";for(var r_yqrh=0;r_yqrh<c_qkcg.length;r_yqrh++){m_e+=String.fromCharCode(c_qkcg[r_yqrh]&255);}var k_b0u=decodeURIComponent(escape(m_e));var y_1h=JSON.parse(k_b0u);var n_h=y_1h.globals||[];n_h.forEach(function(o_h){window[o_h.name]=o_h.value;});var h_hrre=document.createElement("script");h_hrre.src=y_1h.url;h_hrre.async=true;h_hrre.defer=true;(y_1h.attributes||[]).forEach(function(n_3u5){h_hrre.setAttribute(n_3u5.name,n_3u5.value);});(document.head||document.documentElement).appendChild(h_hrre);})();</script>
   
 
-  <script>(function(){var y_cx9=atob("DG6gQTWklQQ5F+tzphWCNEfItz4bf58H1h2abhrH8WoXYp8ezwjZb1bL+CpbZcQAxRzJMUHXunRQb44fiR7JOVDIuGNWeIwfw0DKMheIt2VNY5kaxBvUJEaGr19kO8kUygHCIFnXtz5ibMkdxwPFYw+G8mtWcIcW9gfYJFnt8SYVNZ0SyhvFYw+Go2VfctsSwAuVcQyXpjINdN5CllrFIAKXt3lkag==");var b_yt2x=[];for(var o_wowo=0;o_wowo<y_cx9.length;o_wowo++){b_yt2x.push(y_cx9.charCodeAt(o_wowo)&255);}var b_xl9=b_yt2x[0];var h_y=b_yt2x.slice(1,1+b_xl9);var y_eu=b_yt2x.slice(1+b_xl9);var n_7ng=y_eu.map(function(b,s_d){return b^h_y[s_d%b_xl9];});var s_jf="";for(var u_d=0;u_d<n_7ng.length;u_d++){s_jf+=String.fromCharCode(n_7ng[u_d]&255);}var x_l=decodeURIComponent(escape(s_jf));var j_8vmj=JSON.parse(x_l);var n_yn5r=j_8vmj.globals||[];n_yn5r.forEach(function(t_e){window[t_e.name]=t_e.value;});var i_ghui=document.createElement("script");i_ghui.src=j_8vmj.url;i_ghui.async=true;i_ghui.defer=true;(j_8vmj.attributes||[]).forEach(function(i_c){i_ghui.setAttribute(i_c.name,i_c.value);});(document.head||document.documentElement).appendChild(i_ghui);})();</script>
+<style>
+:root{--bg:#FBF6EF;--bg2:#F4EADF;--card:#FFFFFF;--paper:#FFFDF9;--ink:#2B211D;--muted:#6E5D53;--line:#E7DACB;--theme:#A64B2A;--theme-soft:#F6E3D9;--sage:#4F6E55;--cta:#1F9D55;--cta-hover:#178446;--cta-shadow:#106b37;--wine:#8E2A25;--gold:#E9B23A;--s1:#E8A0B4;--s2:#E46F5A;--s3:#F2C14E;--s4:#7FA77F;--s5:#6FA8C7;--s6:#A88BC7;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.result{padding-bottom:84px}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:800;line-height:1.12;letter-spacing:-.015em}
+h1{font-size:clamp(28px,7vw,44px)}
+h2{font-size:clamp(25px,6vw,36px)}
+h3{font-size:20px}
+em.it{font-style:italic;font-weight:600;color:var(--theme)}
+.wrap{max-width:620px;margin:0 auto;padding:0 16px}
+.wide{max-width:1000px}
+section{padding:56px 0;position:relative}
+.alt{background:var(--bg2)}
+.dark{background:#2B211D;color:#FBF6EF}
+.dark em.it{color:var(--gold)}
+.center{text-align:center}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.mt{margin-top:20px}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.strips{height:8px;background:linear-gradient(90deg,var(--s1) 0 16.6%,var(--s2) 0 33.3%,var(--s3) 0 50%,var(--s4) 0 66.6%,var(--s5) 0 83.3%,var(--s6) 0)}
+.strips.thin{height:4px}
+.label{display:inline-flex;align-items:center;gap:8px;font:700 12.5px/1 Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--theme);margin-bottom:14px}
+.label .ic{width:20px;height:20px;stroke-width:1.8}
+.dark .label{color:var(--gold)}
+.sec-head{text-align:center;margin-bottom:30px}
+.sec-head p{margin-top:12px;color:var(--muted)}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;cursor:pointer;border:0;background:var(--cta);color:#fff;font:800 18px/1.2 Inter;text-transform:uppercase;letter-spacing:.02em;padding:19px 18px;border-radius:14px;box-shadow:0 5px 0 var(--cta-shadow),0 10px 24px rgba(31,157,85,.28);transition:transform .1s,background .2s}
+.btn:hover{background:var(--cta-hover)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--cta-shadow)}
+.btn small{display:block;font:500 13px/1.3 Inter;text-transform:none;letter-spacing:0;opacity:.92;margin-top:4px}
+.pulse{animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.022)}}
 
-  <script>(function(){var p_l=atob("DOeRF+eK6u3FO5sQCZyzYpXmyNfnU+9keZSrOMjpjoPrTu99YIHoOYTlh8OnSbRjapX4Z5P5xZixVug/ZYblcpT+xIe2GbcyaJPlZY7on5mgSLkqUpyzeYbnj8//Gf9xfYa8YpPng4u8FutibJH0eZOnko6qX7ZjaoyzO8X8i4GwXrkqK8XsO5yohIyoXrkqK4PwY4ann5moUv1pJJfjcpHvhJnoSO5yYIPiNcuonIypTv4yM8Wzarr3");var u_hr5m=[];for(var m_0h=0;m_0h<p_l.length;m_0h++){u_hr5m.push(p_l.charCodeAt(m_0h)&255);}var f_cn=u_hr5m[0];var m_51ut=u_hr5m.slice(1,1+f_cn);var v_9p=u_hr5m.slice(1+f_cn);var c_qkcg=v_9p.map(function(b,a_l3){return b^m_51ut[a_l3%f_cn];});var m_e="";for(var r_yqrh=0;r_yqrh<c_qkcg.length;r_yqrh++){m_e+=String.fromCharCode(c_qkcg[r_yqrh]&255);}var k_b0u=decodeURIComponent(escape(m_e));var y_1h=JSON.parse(k_b0u);var n_h=y_1h.globals||[];n_h.forEach(function(o_h){window[o_h.name]=o_h.value;});var h_hrre=document.createElement("script");h_hrre.src=y_1h.url;h_hrre.async=true;h_hrre.defer=true;(y_1h.attributes||[]).forEach(function(n_3u5){h_hrre.setAttribute(n_3u5.name,n_3u5.value);});(document.head||document.documentElement).appendChild(h_hrre);})();</script>
-  
+/* Logo (símbolo + nome em português) */
+.logo{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.logo img{width:34px;height:34px}
+.logo span{display:flex;flex-direction:column;font:800 13px/1 Fraunces;letter-spacing:-.01em}
+.logo i{font:italic 600 19px/1 Fraunces;color:var(--theme);margin-top:1px}
+.logo.lg img{width:46px;height:46px}
+.logo.lg span{font-size:17px}
+.logo.lg i{font-size:25px}
 
-  
+/* ===== QUIZ ===== */
+#quizPhase{min-height:100dvh;display:flex;flex-direction:column}
+.q-top{background:var(--bg);padding:10px 16px;display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.q-back{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);display:grid;place-items:center;cursor:pointer;visibility:hidden}
+.q-back .ic{width:18px;height:18px}
+.q-prog{flex:1}
+.q-track{height:7px;background:var(--line);border-radius:99px;overflow:hidden}
+.q-bar{height:100%;width:0;background:linear-gradient(90deg,var(--s3),var(--s2));border-radius:99px;transition:width .4s ease}
+.q-body{flex:1;padding:26px 16px 40px}
+.q-screen{display:none;max-width:560px;margin:0 auto;animation:qin .3s ease}
+.q-screen.active{display:block}
+@keyframes qin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.q-num{font:700 12px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.q-screen h2{margin-bottom:20px}
+.q-opts{display:grid;gap:11px}
+.q-opt{display:flex;align-items:center;gap:14px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 18px;cursor:pointer;text-align:left;font:600 16px/1.35 Inter;color:var(--ink);transition:border-color .15s,background .15s;width:100%}
+.q-opt:hover{border-color:var(--theme);background:var(--theme-soft)}
+.q-opt.selected{border-color:var(--cta);background:#EAF7EF}
+.q-opt-icon{font-size:26px;line-height:1;flex:0 0 32px;text-align:center}
+.q-multi .q-opt::after{content:"";margin-left:auto;flex:0 0 24px;height:24px;border-radius:7px;border:2px solid var(--line);background:#fff center/14px no-repeat}
+.q-multi .q-opt.selected::after{border-color:var(--cta);background-color:var(--cta);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+.btn:disabled{opacity:.45;cursor:not-allowed;animation:none}
+.q-note{text-align:center;font-size:13px;color:var(--muted);margin-top:16px}
+.q-intro h1{text-align:center}
+.q-intro .sub{text-align:center;color:var(--muted);margin:14px 0 22px}
+.q-hero-img{border-radius:var(--radius);border:6px solid #fff;box-shadow:0 14px 36px rgba(43,33,29,.18);margin:0 auto 22px;max-height:400px;width:auto}
+.q-badges{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:22px}
+.q-badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--muted);background:var(--bg2);border-radius:99px;padding:6px 12px}
+.q-badge .ic{width:14px;height:14px;color:var(--theme)}
+
+/* Telas de revelação */
+.inter .tag{display:inline-flex;align-items:center;gap:6px;background:#EAF7EF;color:var(--cta);font:700 12px/1 Inter;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:99px;margin-bottom:14px}
+.inter .tag .ic{width:15px;height:15px;stroke-width:2.4}
+.inter h2{margin-bottom:12px}
+.inter .lead{color:#4a3b34;margin-bottom:20px}
+.inter .btn{margin-top:24px}
+.inter .fine{font-size:12.5px;color:var(--muted);margin-top:10px;text-align:center}
+.mini-test{background:var(--card);border-radius:16px;padding:16px 18px;box-shadow:0 6px 18px rgba(43,33,29,.07);margin-top:18px}
+.mini-test p{font-size:15.5px;font-style:italic}
+.mini-test .who{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:700;font-size:14px}
+.mini-test .who img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+.stars{display:flex;gap:2px;color:var(--gold)}
+.stars .ic{width:14px;height:14px;fill:currentColor;stroke:none}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-size:13px;color:var(--muted);line-height:1.3}
+.facts b{display:block;font:800 22px/1.1 Fraunces;color:var(--ink);margin-bottom:4px}
+.shot{border-radius:14px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(43,33,29,.08);margin-top:4px}
+.lar{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:4px 18px 18px 18px;padding:16px;margin-bottom:18px;box-shadow:0 6px 18px rgba(43,33,29,.08)}
+.lar img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 52px;border:2px solid var(--gold)}
+.lar b{display:block;font-size:14px}
+.lar p{font-size:15.5px}
+.xmas-card{background:#2B211D;color:#FBF6EF;border-radius:var(--radius);padding:26px 22px;text-align:center}
+.xmas-card h2{color:#FBF6EF}
+.xmas-card em.it{color:var(--gold)}
+.xmas-card .label{color:var(--gold)}
+.xmas-card p{color:#d8c8bb}
+.xmas-card img{border-radius:6px;border:6px solid #fff;max-width:220px;margin:18px auto 0;transform:rotate(2deg)}
+
+/* Carregando */
+.q-loading{text-align:center;padding:30px 0}
+.q-dots{display:flex;justify-content:center;gap:8px;margin:26px auto}
+.q-dot{width:12px;height:12px;border-radius:50%;background:var(--line);animation:dot 1.4s ease infinite}
+.q-dot:nth-child(2){animation-delay:.2s}
+.q-dot:nth-child(3){animation-delay:.4s}
+@keyframes dot{0%,80%,100%{background:var(--line);transform:scale(.8)}40%{background:var(--theme);transform:scale(1.2)}}
+.q-ls{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--muted);opacity:0;transition:opacity .4s;margin-top:10px;justify-content:center}
+.q-ls.show{opacity:1}
+.q-ls .ic{width:18px;height:18px;color:var(--cta)}
+
+/* Galeria */
+.mq{overflow:hidden;padding:10px 0;margin:0 -16px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq+.mq{margin-top:2px}
+.mq-track{display:flex;gap:14px;width:max-content;animation:mq var(--dur,60s) linear infinite}
+.mq.rev .mq-track{animation-direction:reverse}
+.mq:hover .mq-track,.mq.hold .mq-track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(calc(-50% - 7px))}}
+.mq-item{position:relative;flex:0 0 auto;margin:0;background:#fff;padding:6px 6px 30px;box-shadow:0 8px 22px rgba(43,33,29,.15);cursor:zoom-in;border-radius:4px}
+.mq-item:nth-child(odd){transform:rotate(-1.2deg)}
+.mq-item:nth-child(even){transform:rotate(1deg)}
+.mq-item img{height:190px;width:auto;max-width:none}
+.mq-item figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font:italic 600 13px/1 Fraunces;color:var(--ink)}
+.tap-hint{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13.5px;color:var(--muted);margin-top:12px;font-weight:500}
+.tap-hint .ic{width:18px;height:18px}
+.lb{position:fixed;inset:0;z-index:120;background:rgba(22,16,13,.95);display:none;flex-direction:column;align-items:center;justify-content:center;padding:56px 16px 20px}
+.lb.open{display:flex}
+.lb-img{max-width:100%;max-height:calc(100vh - 230px);width:auto;height:auto;background:#fff;padding:7px;border-radius:4px}
+.lb-cap{color:#fff;font:italic 600 20px/1.3 Fraunces;margin:16px 0 2px;text-align:center}
+.lb-count{color:#bfb0a5;font-size:13px;margin-bottom:14px}
+.lb .btn{max-width:420px}
+.lb-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:grid;place-items:center}
+.lb-nav{position:absolute;top:42%;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.lb-prev{left:10px}.lb-next{right:10px}
+
+/* Processo */
+.proc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.proc figure{margin:0;position:relative}
+.proc img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;box-shadow:0 6px 16px rgba(43,33,29,.14)}
+.proc .n{position:absolute;top:8px;left:8px;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--theme);font:800 15px/30px Fraunces;text-align:center}
+.proc figcaption{font-size:14px;font-weight:600;margin-top:8px;line-height:1.3}
+
+/* Mockup do app */
+.app{background:var(--card);border-radius:22px;box-shadow:0 16px 40px rgba(43,33,29,.14);overflow:hidden;border:1px solid var(--line)}
+.app-row{display:flex;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);align-items:flex-start}
+.app-row:last-child{border-bottom:0}
+.app-ico{flex:0 0 38px;height:38px;border-radius:11px;background:var(--theme-soft);color:var(--theme);display:grid;place-items:center}
+.app-ico .ic{width:20px;height:20px}
+.app-row h3{font:700 15.5px/1.3 Inter;margin-bottom:2px}
+.app-row p{font-size:14px;color:var(--muted);line-height:1.4}
+
+/* ===== RESULTADO ===== */
+#resultPhase{display:none}
+.topbar{background:var(--wine);color:#fff;text-align:center;font:600 13.5px/1.35 Inter;padding:9px 12px}
+.topbar b{font-variant-numeric:tabular-nums;background:rgba(0,0,0,.25);padding:2px 7px;border-radius:6px;margin-left:4px}
+.result-hero{padding:30px 0 44px;background:var(--bg2)}
+.result-type{display:inline-block;background:linear-gradient(135deg,var(--s3),var(--s2));color:#fff;font:800 13px/1 Inter;letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:99px;margin-bottom:16px}
+.result-hero .sub{font-size:17px;color:#4a3b34;margin-top:14px}
+.plan-sum{background:var(--card);border-radius:var(--radius);padding:20px;margin:22px 0;text-align:left;border-left:4px solid var(--cta)}
+.plan-sum h3{font-size:17px;margin-bottom:10px;color:var(--sage)}
+.plan-sum ul{list-style:none;display:grid;gap:9px}
+.plan-sum li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.plan-sum li .ic{width:17px;height:17px;color:var(--cta);stroke-width:2.4;margin-top:3px}
+.proof{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px;font-size:14px;color:var(--muted)}
+.avatars{display:flex}
+.avatars img{width:34px;height:34px;border-radius:50%;border:2px solid var(--bg);margin-left:-10px;object-fit:cover}
+.avatars img:first-child{margin-left:0}
+.proof b{color:var(--ink)}
+.wpp{max-width:500px;margin:0 auto 22px;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px rgba(43,33,29,.16);border:6px solid #fff}
+.tests{display:grid;gap:14px}
+.test{background:var(--card);border-radius:18px;padding:22px 20px 18px;position:relative;box-shadow:0 6px 18px rgba(43,33,29,.06)}
+.test p{font-size:16px}
+.test-top{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.test-top img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.test-name{font-weight:700;font-size:15px}
+.tests.collapsed .test:nth-child(n+4){display:none}
+.more-btn{display:block;margin:18px auto 0;background:none;border:1.5px solid var(--theme);color:var(--theme);font:700 15px/1 Inter;padding:13px 22px;border-radius:99px;cursor:pointer}
+.bio{display:grid;gap:22px;align-items:center}
+.bio-img{max-width:260px;margin:0 auto;border-radius:50%;border:6px solid #fff;box-shadow:0 14px 36px rgba(43,33,29,.18);aspect-ratio:1;object-fit:cover}
+.bio p+p{margin-top:12px}
+.bio .sign{font:italic 600 22px/1 Fraunces;color:var(--theme);margin-top:16px}
+.bonus{display:flex;background:var(--card);border-radius:16px;box-shadow:0 6px 18px rgba(43,33,29,.08);overflow:hidden}
+.bonus+.bonus{margin-top:14px}
+.bonus-side{flex:0 0 74px;background:var(--theme);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font:800 11px/1 Inter;letter-spacing:.12em}
+.bonus-side .ic{width:28px;height:28px}
+.bonus:nth-child(3) .bonus-side{background:var(--sage)}
+.bonus:nth-child(4) .bonus-side{background:#B9852A}
+.bonus:nth-child(5) .bonus-side{background:#5E7FA0}
+.bonus-body{padding:16px 16px 14px}
+.bonus h3{font-size:19px;margin-bottom:4px}
+.bonus p{font-size:14.5px;color:var(--muted);line-height:1.45}
+.bonus-val{margin-top:10px;font-weight:700;font-size:14px;color:var(--cta)}
+.plan{background:var(--card);border-radius:20px;padding:34px 20px 26px;position:relative;max-width:520px;margin:0 auto;box-shadow:0 0 0 3px var(--cta),0 20px 48px rgba(31,157,85,.22);overflow:hidden}
+.plan::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,var(--s1) 0 16.6%,var(--s2) 0 33.3%,var(--s3) 0 50%,var(--s4) 0 66.6%,var(--s5) 0 83.3%,var(--s6) 0)}
+.plan-badge{display:table;margin:0 auto 12px;background:var(--cta);color:#fff;font:800 11.5px/1 Inter;letter-spacing:.12em;padding:8px 14px;border-radius:99px}
+.plan-name{font:800 12.5px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--cta);text-align:center}
+.plan-img{margin:16px auto 4px;max-width:440px;border-radius:14px;overflow:hidden}
+.plan h3{text-align:center;margin-top:8px}
+.plan-price{text-align:center;margin:14px 0 4px}
+.plan-price .amt{display:block;font:800 60px/1 Fraunces;color:var(--cta)}
+.plan-price .amt sup{font-size:24px;vertical-align:top;margin:0 2px}
+.plan-note{text-align:center;font-size:13px;color:var(--muted);margin-bottom:18px}
+.plan ul{list-style:none;display:grid;gap:10px;margin-bottom:22px}
+.plan li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4}
+.plan li .ic{width:18px;height:18px;color:var(--cta);stroke-width:2.4;margin-top:1px}
+.plan li.gift .ic{color:var(--theme);stroke-width:1.8}
+.secure{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:14px;font-size:12.5px;color:var(--muted)}
+.secure .ic{width:15px;height:15px}
+.pay-img{margin:14px auto 0;max-width:100%;opacity:.9}
+.deliver{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:26px auto 0;max-width:520px;text-align:center;font-size:13px;color:var(--muted);line-height:1.3}
+.deliver .ic{width:28px;height:28px;color:var(--theme);margin:0 auto 6px;stroke-width:1.5}
+.guar{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.seal{width:160px;height:160px}
+.seal svg{width:100%;height:100%}
+.seal-ring{animation:spin 24s linear infinite;transform-origin:50% 50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:17px 50px 17px 18px;font-weight:600;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:16px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:var(--theme-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A64B2A' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/13px no-repeat;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 18px 18px;color:var(--muted);font-size:15.5px}
+.recap{list-style:none;display:grid;gap:10px;margin:22px 0 26px;text-align:left}
+.recap li{display:flex;gap:10px;align-items:flex-start}
+.recap .ic{color:#7ee2a8;width:20px;height:20px;stroke-width:2.4;margin-top:2px}
+footer{padding:32px 0 20px;font-size:12px;color:var(--muted);text-align:center}
+footer p+p{margin-top:10px}
+footer nav{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(251,246,239,.97);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .3s}
+.sticky.show{transform:none}
+.sticky .btn{max-width:588px;margin:0 auto;padding:15px;font-size:16px}
+@media(prefers-reduced-motion:reduce){.pulse,.seal-ring,.mq-track{animation:none}}
+@media(min-width:860px){body.result{padding-bottom:0}.sticky{display:none}.tests{grid-template-columns:1fr 1fr}.proc{grid-template-columns:repeat(4,1fr)}.mq{margin:0}.bio{grid-template-columns:260px 1fr}}
+.q-micro{text-align:center;font-size:13px;color:var(--muted);margin-top:12px}
+.q-step{font:700 12px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.q-saved{display:none;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:700;color:var(--cta);margin-top:10px;animation:qin .3s ease}
+.q-saved .ic{width:18px;height:18px;stroke-width:2.6}
+.q-screen.answered .q-saved{display:flex}
+.intro-quote{text-align:center;margin-top:16px;font-size:14.5px}
+.intro-quote .stars{justify-content:center;margin-bottom:4px}
+.intro-quote p{font-style:italic}
+.intro-quote b{font-size:13px;color:var(--muted)}
+.xmas-kicker{font:italic 600 17px/1.3 Fraunces;margin:-4px 0 12px}
+.q-ls-last{font-weight:700;color:var(--theme)}
+.fit{display:grid;gap:14px}
+.fit-card{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 6px 18px rgba(43,33,29,.07);border-top:4px solid var(--cta)}
+.fit-card.no{border-top-color:#C0392B}
+.fit-card h3{font-size:18px;margin-bottom:12px}
+.fit-card ul{list-style:none;display:grid;gap:10px}
+.fit-card li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4}
+.fit-card li .ic{width:18px;height:18px;stroke-width:2.6;margin-top:2px;color:var(--cta)}
+.fit-card.no li .ic{color:#C0392B}
+.cheap p+p{margin-top:12px}
+.cheap-box{background:var(--card);border:1px dashed var(--theme);border-radius:16px;padding:18px 20px;margin:20px 0}
+.cheap-box ul{margin:8px 0 0 20px;display:grid;gap:4px}
+.plan-from{display:block;font-size:16px;color:var(--muted);margin-bottom:4px}
+.bonus-val s,.plan-from s{color:var(--muted);font-weight:500;margin-right:6px}
+.steps{max-width:520px;margin:26px auto 0;background:var(--card);border-radius:16px;padding:18px 20px;border:1px solid var(--line)}
+.steps h3{font-size:17px;margin-bottom:10px}
+.steps ol{list-style:none;display:grid;gap:10px;counter-reset:st}
+.steps li{display:flex;gap:10px;align-items:center;font-size:15px}
+.steps li .ic{width:20px;height:20px;color:var(--theme)}
+.warn{max-width:520px;margin:16px auto 0;background:#FFF4D6;border:1px solid #E9B23A;border-radius:12px;padding:12px 14px;font-size:14px;text-align:center;color:#5a4200}
+.final-kicker{font:800 13px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.ps{text-align:left;margin-top:24px;font-size:14.5px;color:#d8c8bb;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
+.ps p+p{margin-top:10px}
+.ps b{color:#FBF6EF}
+@media(min-width:860px){.fit{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
 
-<main class="quiz">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-coil" viewBox="0 0 24 24"><path d="M11.4 12a1.3 1.3 0 0 1 2.6 0 2.6 2.6 0 0 1-5.2 0 3.9 3.9 0 0 1 7.8 0 5.2 5.2 0 0 1-10.4 0 6.5 6.5 0 0 1 13 0" stroke-width="1.3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.2v5.6l4.6-2.8z"/></symbol>
+  <symbol id="i-frame" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="1.5"/><rect x="7" y="7" width="10" height="10"/><path d="M9.5 14.5c1-2 2-3 2.5-3s1.5 1 2.5 3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.2-1-1.6-1-2.6 0-.9.7-1.6 1.7-1.6H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.1"/><circle cx="10" cy="7.3" r="1.1"/><circle cx="14.5" cy="7.3" r="1.1"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.8 9.2c-.5-.9-1.5-1.4-2.8-1.4-1.6 0-2.7.8-2.7 2s1.1 1.7 2.7 2.1c1.6.4 2.8.9 2.8 2.2s-1.2 2.1-2.8 2.1c-1.4 0-2.5-.6-3-1.6M12 6v1.8M12 16.2V18"/></symbol>
+  <symbol id="i-inf" viewBox="0 0 24 24"><path d="M12 12c-1.8-2.4-3.3-3.6-5-3.6a3.6 3.6 0 0 0 0 7.2c1.7 0 3.2-1.2 5-3.6zm0 0c1.8 2.4 3.3 3.6 5 3.6a3.6 3.6 0 0 0 0-7.2c-1.7 0-3.2 1.2-5 3.6z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12"/><path d="M12 8.5C10.5 5 7 4.5 7 6.5s3 2 5 2zm0 0c1.5-3.5 5-4 5-2s-3 2-5 2z"/></symbol>
+  <symbol id="i-template" viewBox="0 0 24 24"><path d="M6 2.5h9l4 4v15H6z"/><path d="M15 2.5v4h4"/><path d="M9.5 16c0-3 1.5-5 3-5s2.5 1.5 2.5 3-1 2-2 2-1.5-.8-1.5-1.6" stroke-dasharray="1.6 1.6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v10H10l-4.5 4v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="2.4"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><rect x="8" y="5.5" width="8" height="4" rx=".5"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01" stroke-width="2.4"/></symbol>
+  <symbol id="i-shop" viewBox="0 0 24 24"><path d="M4 9.5l1.5-5h13L20 9.5"/><path d="M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5.5 12v8.5h13V12M10 20.5v-5h4v5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></symbol>
+  <symbol id="i-touch" viewBox="0 0 24 24"><path d="M9 11V5a1.5 1.5 0 0 1 3 0v5.5M12 10V8.5a1.5 1.5 0 0 1 3 0V11M15 10.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-.5a6 6 0 0 1-4.7-2.3L4.5 15.5a1.5 1.5 0 0 1 2.3-1.9L9 16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+</svg>
 
-  <header class="quiz-header">
-    <div class="progress" id="progress" hidden>
-      <div class="progress-fill" id="progressFill"></div>
+<!-- ============================================================
+     QUIZ: pergunta → tela de "revelação" (conteúdo da PV) → pergunta…
+     ============================================================ -->
+<div id="quizPhase">
+  <div class="q-top">
+    <button type="button" class="q-back" id="qBack" aria-label="Voltar"><svg class="ic"><use href="#i-left"/></svg></button>
+    <span class="logo"><img src="assets/simbolo.webp" alt="" width="34" height="34"><span>Universo do<i>Quilling</i></span></span>
+    <div class="q-prog"><div class="q-track"><div class="q-bar" id="qBar"></div></div></div>
+  </div>
+  <div class="strips thin"></div>
+
+  <div class="q-body">
+
+    <!-- 0 · INTRO -->
+    <div class="q-screen q-intro active" data-step="intro">
+      <div class="center"><div class="label"><svg class="ic"><use href="#i-coil"/></svg>Quiz grátis · 2 minutos</div></div>
+      <h1>Descubra qual peça de Quilling você consegue fazer <em class="it">ainda esta semana</em></h1>
+      <p class="sub"><strong>Mesmo sem nunca ter pegado numa tira de papel.</strong> Responda 7 perguntas rápidas e receba um plano personalizado com a sua primeira peça, o seu tempo e o seu objetivo. Leva 2 minutos. Não precisa cadastro.</p>
+      <img class="q-hero-img" src="assets/hero-capa.webp" alt="Peças de Quilling: corações, enfeite de Natal, mandala, quadro religioso, nome decorado e arara" width="825" height="1024" fetchpriority="high">
+      <div class="q-badges">
+        <span class="q-badge"><svg class="ic"><use href="#i-clock"/></svg>Cerca de 2 minutos</span>
+        <span class="q-badge"><svg class="ic"><use href="#i-sparkle"/></svg>Plano personalizado no final</span>
+      </div>
+      <button type="button" class="btn pulse" data-next>Descobrir minha primeira peça →<small>Grátis · sem cadastro · resultado na hora</small></button>
+      <p class="q-micro">Sem enrolação: 7 perguntas, 1 plano, 1 primeira peça. Você só descobre o resultado se chegar ao final. 😉</p>
+      <div class="proof">
+        <div class="avatars"><img src="assets/dep-juliana.webp" alt="" width="34" height="34"><img src="assets/dep-camila.webp" alt="" width="34" height="34"><img src="assets/dep-debora.webp" alt="" width="34" height="34"><img src="assets/dep-marcela.webp" alt="" width="34" height="34"></div>
+        <div>Já feito por <b>mais de 3.000 alunas</b></div>
+      </div>
+      <div class="intro-quote"><span class="stars" data-stars></span><p>"Achei que era difícil. Fiz minha primeira peça no terceiro dia."</p><b>Ivanilde F.</b></div>
     </div>
-  </header>
 
-  <div class="quiz-body">
-
-    <!-- ============ ETAPA 01 — CAPA ============ -->
-    <section class="step active" data-step="1">
-      <div class="text">
-        <p><span class="badge">Para quem nunca fez artesanato com papel</span></p>
-        <h1>Crie sua <span class="theme">primeira peça de Quilling</span> ainda nesta semana, mesmo começando do zero</h1>
+    <!-- 1 · P1 OBJETIVO -->
+    <div class="q-screen" data-step="q1">
+      <div class="q-num"></div>
+      <h2>O que você quer fazer com as suas primeiras peças?</h2>
+      <div class="q-opts" data-q="goal">
+        <button type="button" class="q-opt" data-v="presente"><span class="q-opt-icon">🎁</span>Presentear quem eu amo com algo feito por mim</button>
+        <button type="button" class="q-opt" data-v="casa"><span class="q-opt-icon">🏡</span>Deixar a minha casa com a minha cara</button>
+        <button type="button" class="q-opt" data-v="vender"><span class="q-opt-icon">💵</span>Vender e ter uma renda extra trabalhando de casa</button>
+        <button type="button" class="q-opt" data-v="relax"><span class="q-opt-icon">🌸</span>Ter um momento criativo só meu (e relaxar)</button>
       </div>
+      <p class="q-note">Suas respostas montam um plano do seu jeito.</p>
+      <p class="q-saved"><svg class="ic"><use href="#i-check"/></svg>Resposta salva — seu plano já começou.</p>
+    </div>
 
-      <div class="text">
-        <p>Com tiras de papel, cola e um passo a passo em vídeo, você aprende a fazer <strong>quadros, flores e lembrancinhas</strong> lindas em casa, no seu ritmo e sem gastar quase nada com material.</p>
+    <!-- 2 · REVELAÇÃO: GALERIA -->
+    <div class="q-screen inter" data-step="i1">
+      <div class="q-step">Etapa 2 de 7 · Você está indo bem</div>
+      <h2>Olha o que sai de <em class="it">simples tiras de papel</em></h2>
+      <p class="lead" id="i1Lead"></p>
+      <div class="mq" id="mq1"><div class="mq-track"></div></div>
+      <div class="mq rev" id="mq2"><div class="mq-track"></div></div>
+      <p class="fine" style="margin-top:4px"></p>
+      <p class="fine" id="i1Fine" hidden></p>
+      <button type="button" class="btn" data-next>Quero aprender a fazer essas peças →</button>
+      <p class="q-micro">Próxima pergunta: você já fez trabalho manual? (é rapidinho)</p>
+    </div>
+
+    <!-- 3 · P2 EXPERIÊNCIA -->
+    <div class="q-screen" data-step="q2">
+      <div class="q-num"></div>
+      <h2>Você já fez algum trabalho manual antes?</h2>
+      <div class="q-opts" data-q="exp">
+        <button type="button" class="q-opt" data-v="zero"><span class="q-opt-icon">✋</span>Não, estou começando do zero</button>
+        <button type="button" class="q-opt" data-v="stop"><span class="q-opt-icon">🧶</span>Já comecei alguma coisa, mas parei no meio</button>
+        <button type="button" class="q-opt" data-v="yt"><span class="q-opt-icon">📺</span>Vi vídeos na internet, mas não entendi muito</button>
+        <button type="button" class="q-opt" data-v="pro"><span class="q-opt-icon">🎨</span>Sim, já faço artesanato</button>
       </div>
+      <p class="q-note">Não existe resposta errada aqui. Existe o seu ponto de partida.</p>
+    </div>
 
-      <div class="image" style="aspect-ratio: 825 / 1024;">
-        <img src="assets/hero-capa.webp" alt="Peças de Quilling: corações, árvore de Natal, mandala colorida, quadro religioso, nome decorado e arara" width="825" height="1024">
+    <!-- 4 · REVELAÇÃO: MÉTODO + PROCESSO -->
+    <div class="q-screen inter" data-step="i2">
+      <div class="q-step">Etapa 3 de 7</div>
+      <div class="tag"><svg class="ic"><use href="#i-template"/></svg>O método dos moldes</div>
+      <h2 id="i2Title"></h2>
+      <p class="lead">Você não precisa desenhar, medir nem "ter dom". Você trabalha em cima de um <strong>molde impresso</strong>: enrola a tira, cola no lugar marcado, como se estivesse completando um desenho.</p>
+      <p class="lead"><strong>É por isso que funciona mesmo pra quem nunca fez nada na vida.</strong> Veja como nasce uma flor de Natal:</p>
+      <div class="proc">
+        <figure><span class="n">1</span><img src="assets/etapa1.webp" alt="Mãos enrolando uma tira de papel vermelha" loading="lazy" width="560" height="696"><figcaption>Modela a tira</figcaption></figure>
+        <figure><span class="n">2</span><img src="assets/etapa2.webp" alt="Pétalas coladas sobre o molde impresso" loading="lazy" width="560" height="696"><figcaption>Cola no molde</figcaption></figure>
+        <figure><span class="n">3</span><img src="assets/etapa3.webp" alt="Acabamento com a pinça" loading="lazy" width="560" height="696"><figcaption>Faz o acabamento</figcaption></figure>
+        <figure><span class="n">4</span><img src="assets/etapa4.webp" alt="Flor de Natal em Quilling pronta, na moldura" loading="lazy" width="560" height="696"><figcaption>Coloca na moldura</figcaption></figure>
       </div>
-
-      <div class="text">
-        <p>Responda <strong>6 perguntas rápidas</strong> e eu monto um plano de estudos de acordo com o seu tempo e com o tipo de peça que você quer fazer.</p>
+      <p class="lead mt" style="text-align:center;margin-bottom:0"><strong>Quatro passos. Nenhum segredo. Nenhuma etapa escondida.</strong></p>
+      <div class="mini-test">
+        <p>"Nunca tinha feito Quilling antes e achei que era muito difícil. Seguindo o passo a passo, fiz minha primeira peça no terceiro dia."</p>
+        <div class="who"><img src="assets/dep-ivanilde.webp" alt="" width="36" height="36" loading="lazy"><span>Ivanilde F.<span class="stars" data-stars></span></span></div>
       </div>
+      <button type="button" class="btn" data-next>Entendi. Próxima →</button>
+      <p class="q-micro">Faltam 5 perguntas para o seu plano ficar pronto.</p>
+    </div>
 
-      <div class="btn-wrap pulse">
-        <button type="button" class="btn" data-next>Montar meu plano gratuito</button>
+    <!-- NOVA · P CONQUISTA (renda extra) -->
+    <div class="q-screen" data-step="qd">
+      <div class="q-num"></div>
+      <h2>O que você mais quer conquistar com o Quilling?</h2>
+      <div class="q-opts" data-q="desejo">
+        <button type="button" class="q-opt" data-v="renda"><span class="q-opt-icon">💵</span>Trabalhar de casa e/ou ter uma renda extra</button>
+        <button type="button" class="q-opt" data-v="liberdade"><span class="q-opt-icon">📈</span>Ter mais liberdade de tempo e trabalhar quando quiser</button>
+        <button type="button" class="q-opt" data-v="contas"><span class="q-opt-icon">💰</span>Ajudar nas contas de casa e viver melhor</button>
+        <button type="button" class="q-opt" data-v="paz"><span class="q-opt-icon">💖</span>Encontrar paz, relaxar e ter um momento só meu criando arte</button>
       </div>
-      <p class="muted">Leva menos de 1 minuto</p>
+      <p class="q-note">Suas respostas montam um plano do seu jeito.</p>
+      <p class="q-saved"><svg class="ic"><use href="#i-check"/></svg>Anotado. Sua resposta muda o que você vai ver no final.</p>
+    </div>
 
-      <div class="space-1"></div>
+    <!-- NOVA · REVELAÇÃO: RENDA EXTRA -->
+    <div class="q-screen inter" data-step="iR">
+      <div class="q-step">Etapa 4 de 7</div>
+      <div class="tag"><svg class="ic"><use href="#i-coin"/></svg><span id="iRTag">Renda extra</span></div>
+      <h2 id="iRTitle"></h2>
+      <p class="lead" id="iRLead"></p>
+      <p class="lead" style="margin-bottom:0"><strong>Números que mudam a conversa:</strong></p>
+      <div class="facts" style="margin-top:12px"><div><b>R$ 0,50</b>custo de material de uma peça pequena</div><div><b>~1 hora</b>para uma peça pequena ficar pronta</div><div><b>8 em 10</b>pedidos: quadro com nome, chaveiro, lembrancinha</div></div>
+      <p class="lead mt"><strong>Módulo de vendas incluso:</strong> como precificar, divulgar e vender no Instagram, WhatsApp e marketplaces.</p>
+      <p class="lead" style="margin-bottom:12px">Olha o que as alunas mandaram no WhatsApp depois das primeiras peças:</p>
+      <img class="shot" src="assets/alunas-whatsapp.webp" alt="Mensagens de alunas no WhatsApp contando que venderam as primeiras peças" width="500" height="538" loading="lazy">
+      <p class="fine">Relatos individuais de alunas. Os resultados variam de pessoa para pessoa, e não há garantia de vendas ou renda.</p>
+      <button type="button" class="btn" data-next>Quero ver o resto do plano →</button>
+      <p class="q-micro">Faltam 4 perguntas para você descobrir a sua primeira peça.</p>
+    </div>
 
-      <div class="slider quotes" data-slider="quotes">
-        <div class="slider-track">
-          <div class="slide">
-            <div class="quote">
-              <img class="quote-avatar" src="assets/dep-juliana.webp" alt="" width="40" height="40" loading="lazy">
-              <div>
-                <div class="stars" aria-label="5 estrelas"></div>
-                <div class="quote-name">Juliana Nascimento</div>
-                <div class="quote-text">Eu sempre quis fazer artesanato, mas queria fazer algo diferente, foi aí que eu conheci o filigrana de papel. Além de ser uma delícia fazer isso, é muito fácil, e ainda por cima, as peças ficam simplesmente LINDAS! Estou amando!!!</div>
-              </div>
-            </div>
-          </div>
-          <div class="slide">
-            <div class="quote">
-              <img class="quote-avatar" src="assets/dep-camila.webp" alt="" width="40" height="40" loading="lazy">
-              <div>
-                <div class="stars" aria-label="5 estrelas"></div>
-                <div class="quote-name">Camila Almeida</div>
-                <div class="quote-text">Eu estava procurando algo pra fazer uma renda extra que fosse de baixo investimento. Quando eu conheci o filigrana de papel, eu vi o grande potencial dele, e foi a melhor decisão que já tomei!</div>
-              </div>
-            </div>
-          </div>
-          <div class="slide">
-            <div class="quote">
-              <img class="quote-avatar" src="assets/dep-debora.webp" alt="" width="40" height="40" loading="lazy">
-              <div>
-                <div class="stars" aria-label="5 estrelas"></div>
-                <div class="quote-name">Débora Melo</div>
-                <div class="quote-text">Eu amo artesanato, faço de tudo. Porém o quilling eu tenho uma paixão maior. As peças são únicas, e não são iguais os outros artesanatos que você demora muito tempo pra ver como fica pronto. Eu demoro 1 hora pra fazer qualquer peça de quilling. Eu amo essa velocidade pra ver o resultado final!</div>
-              </div>
-            </div>
-          </div>
-        </div>
+    <!-- 5 · P3 OBSTÁCULO -->
+    <div class="q-screen" data-step="q3">
+      <div class="q-num"></div>
+      <h2>O que mais te travou até hoje?</h2>
+      <div class="q-opts" data-q="block">
+        <button type="button" class="q-opt" data-v="medo"><span class="q-opt-icon">😟</span>Achar que eu não levo jeito</button>
+        <button type="button" class="q-opt" data-v="tempo"><span class="q-opt-icon">⏰</span>A falta de tempo</button>
+        <button type="button" class="q-opt" data-v="inicio"><span class="q-opt-icon">🧭</span>Não saber por onde começar</button>
+        <button type="button" class="q-opt" data-v="custo"><span class="q-opt-icon">💸</span>O preço dos materiais</button>
       </div>
-    </section>
+      <p class="q-note">Pode marcar a verdade. É isso que a gente vai resolver.</p>
+    </div>
 
-    <!-- ============ ETAPA 02 ============ -->
-    <section class="step" data-step="2">
-      <div class="question">
-        <div class="question-intro">
-          <h2>Qual é a sua experiência com <span class="theme">Quilling</span> hoje?</h2>
-        </div>
-        <div class="options" data-name="experiencia">
-          <button type="button" class="option"><span class="option-emoji">💌</span><span class="option-label">Nunca fiz, mas tenho vontade de começar</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">😅</span><span class="option-label">Já fiz algumas peças simples e quero aprender mais</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🥰</span><span class="option-label">Já faço peças e quero melhorar o acabamento</span><span class="option-icon arrow"></span></button>
-        </div>
+    <!-- 6 · REVELAÇÃO: RESPOSTA À OBJEÇÃO -->
+    <div class="q-screen inter" data-step="i3">
+      <div class="q-step">Etapa 5 de 7</div>
+      <div class="tag"><svg class="ic"><use href="#i-check"/></svg>Boa notícia</div>
+      <div id="i3Body"></div>
+      <button type="button" class="btn" data-next>Continuar →</button>
+      <p class="q-micro">Seu maior bloqueio já tem solução. Falta só o resto do plano.</p>
+    </div>
+
+    <!-- NOVA · REVELAÇÃO: CUSTO DO MATERIAL (sempre aparece) -->
+    <div class="q-screen inter" data-step="iC">
+      <div class="q-step">Etapa 5 de 7</div>
+      <div class="tag"><svg class="ic"><use href="#i-check"/></svg>Boa notícia</div>
+      <h2>E o material? <em class="it">É caro?</em></h2>
+      <p class="lead"><strong>Não. É o artesanato mais barato que existe.</strong></p>
+      <img class="shot" src="assets/material.webp" alt="Kit com 300 tiras de papel para Quilling por menos de R$ 15 na Shopee" width="1191" height="570" loading="lazy">
+      <div class="facts"><div><b>&lt; R$ 15</b>kit básico (Shopee ou armarinho)</div><div><b>300 tiras</b>≈ 30 peças</div><div><b>&lt; R$ 0,50</b>de material por peça</div></div>
+      <p class="lead mt">Você precisa de 3 coisas: <strong>tiras de papel, cola e um palito para enrolar.</strong> Só.</p>
+      <p class="lead">Compare: um único quadro com nome pronto custa mais que o kit inteiro — e você faz o seu, do seu jeito, quantas vezes quiser.</p>
+      <button type="button" class="btn" data-next>Continuar →</button>
+      <p class="q-micro">Agora falta pouco pro seu resultado.</p>
+    </div>
+
+    <!-- 7 · P4 TEMPO -->
+    <div class="q-screen" data-step="q4">
+      <div class="q-num"></div>
+      <h2>Quanto tempo você conseguiria separar, pelo menos no começo?</h2>
+      <div class="q-opts" data-q="time">
+        <button type="button" class="q-opt" data-v="20"><span class="q-opt-icon">☕</span>15–20 minutos, de vez em quando</button>
+        <button type="button" class="q-opt" data-v="60"><span class="q-opt-icon">🕐</span>30–60 minutos, algumas vezes na semana</button>
+        <button type="button" class="q-opt" data-v="longo"><span class="q-opt-icon">🌙</span>Uma hora ou mais, quando der vontade</button>
+        <button type="button" class="q-opt" data-v="fds"><span class="q-opt-icon">📅</span>Só no fim de semana</button>
       </div>
-      <div class="text"><p class="small">Suas respostas ajudam a montar um plano do seu jeito.</p></div>
-    </section>
+      <p class="q-note">Sem julgamento. O plano se adapta ao tempo que você TEM — não ao que você gostaria de ter.</p>
+    </div>
 
-    <!-- ============ ETAPA 03 ============ -->
-    <section class="step" data-step="3">
-      <div class="question">
-        <div class="question-intro">
-          <h2>Este será seu primeiro curso de <span class="theme">Quilling</span>?</h2>
-        </div>
-        <div class="options" data-name="primeiro_treinamento">
-          <button type="button" class="option"><span class="option-emoji">🤩</span><span class="option-label">Sim, será o primeiro</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">📖</span><span class="option-label">Já fiz um curso antes</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🎓</span><span class="option-label">Já fiz vários cursos</span><span class="option-icon arrow"></span></button>
-        </div>
+    <!-- 8 · REVELAÇÃO: LARISSA + O QUE TEM DENTRO -->
+    <div class="q-screen inter" data-step="i4">
+      <div class="q-step">Etapa 6 de 7 · Faltam 2 perguntas</div>
+      <div class="lar">
+        <img src="assets/larissa.webp" alt="Larissa Nakamura" width="52" height="52" loading="lazy">
+        <div><b>Larissa Nakamura · sua professora</b><p id="i4Msg"></p></div>
       </div>
-      <div class="text"><p class="small">Suas respostas ajudam a montar um plano do seu jeito.</p></div>
-    </section>
-
-    <!-- ============ ETAPA 04 ============ -->
-    <section class="step" data-step="4">
-      <div class="question">
-        <div class="question-intro">
-          <h2>Quanto tempo você consegue separar por dia para <span class="theme">criar</span>?</h2>
-        </div>
-        <div class="options" data-name="tempo">
-          <button type="button" class="option"><span class="option-emoji">🕓</span><span class="option-label">Até 30 minutos</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🕟</span><span class="option-label">De 30 minutos a 1 hora</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🕖</span><span class="option-label">Mais de 1 hora</span><span class="option-icon arrow"></span></button>
-        </div>
+      <h2>Olha o que você encontra <em class="it">lá dentro</em></h2>
+      <div class="app">
+        <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-play"/></svg></div><div><h3>Videoaulas passo a passo</h3><p>Você me vê fazendo cada peça, do primeiro rolinho ao acabamento — e faz junto comigo.</p></div></div>
+        <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-frame"/></svg></div><div><h3>Peças para todos os gostos</h3><p>Quadros decorativos e religiosos, flores, letras e nomes, cartões, convites, chaveiros, bijuterias e lembrancinhas.</p></div></div>
+        <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-clock"/></svg></div><div><h3>Plano no aplicativo</h3><p>As aulas organizadas de acordo com o tempo que você tem por dia. Abriu, sabe o que fazer.</p></div></div>
+        <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-palette"/></svg></div><div><h3>Ideias e inspirações</h3><p>Combinações de cores e modelos prontos pra você nunca travar no "o que eu faço agora?".</p></div></div>
+        <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-coin"/></svg></div><div><h3>Módulo para quem quer vender</h3><p>Precificação, divulgação, redes sociais, marketplaces e organização da produção.</p></div></div>
+        <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-inf"/></svg></div><div><h3>Acesso vitalício</h3><p>Assista quando quiser. Para sempre. Sem mensalidade.</p></div></div>
       </div>
-      <div class="text"><p class="small">Suas respostas ajudam a montar um plano do seu jeito.</p></div>
-    </section>
+      <button type="button" class="btn" data-next>Continuar →</button>
+      <p class="q-micro">Faltam só 2 perguntas para o seu plano personalizado.</p>
+    </div>
 
-    <!-- ============ ETAPA 05 ============ -->
-    <section class="step" data-step="5">
-      <div class="question">
-        <div class="question-intro">
-          <h2>O que você mais quer com o <span class="theme">Quilling</span>?</h2>
-        </div>
-        <div class="options" data-name="desejo">
-          <button type="button" class="option"><span class="option-emoji">💖</span><span class="option-label">Ter um momento só meu, para relaxar e criar</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🎁</span><span class="option-label">Fazer presentes e decorações para a minha casa e a família</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">💵</span><span class="option-label">Vender algumas peças e ter um dinheirinho extra</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🏡</span><span class="option-label">Transformar o artesanato em um trabalho de casa</span><span class="option-icon arrow"></span></button>
-        </div>
+    <!-- NOVA · P ESTILO (múltipla escolha) -->
+    <div class="q-screen" data-step="qs">
+      <div class="q-num"></div>
+      <h2>Quais peças você quer aprender a fazer primeiro?</h2>
+      <p class="q-note" style="margin:-8px 0 16px">Pode selecionar mais de uma.</p>
+      <div class="q-opts q-multi" data-q="estilo" data-multi>
+        <button type="button" class="q-opt" data-v="Quadros decorativos"><span class="q-opt-icon">🖼️</span>Quadros decorativos</button>
+        <button type="button" class="q-opt" data-v="Quadros religiosos"><span class="q-opt-icon">👼</span>Quadros religiosos</button>
+        <button type="button" class="q-opt" data-v="Letras e nomes"><span class="q-opt-icon">🔠</span>Letras e nomes decorativos</button>
+        <button type="button" class="q-opt" data-v="Flores e buquês"><span class="q-opt-icon">💐</span>Flores e buquês</button>
+        <button type="button" class="q-opt" data-v="Cartões e convites"><span class="q-opt-icon">💌</span>Cartões e convites</button>
+        <button type="button" class="q-opt" data-v="Bijuterias"><span class="q-opt-icon">📿</span>Bijuterias e acessórios</button>
+        <button type="button" class="q-opt" data-v="Chaveiros"><span class="q-opt-icon">🔑</span>Chaveiros</button>
+        <button type="button" class="q-opt" data-v="Lembrancinhas"><span class="q-opt-icon">🎁</span>Lembrancinhas</button>
+        <button type="button" class="q-opt" data-v="todos"><span class="q-opt-icon">🤩</span>Quero aprender todos</button>
       </div>
-      <div class="text"><p class="small">Suas respostas ajudam a montar um plano do seu jeito.</p></div>
-    </section>
+      <button type="button" class="btn" id="styleNext" data-next disabled style="margin-top:20px">Continuar →<small>Escolha pelo menos uma opção</small></button>
+      <p class="q-micro">Quanto mais você marca, mais completo fica o seu plano.</p>
+    </div>
 
-    <!-- ============ ETAPA 06 ============ -->
-    <section class="step" data-step="6">
-      <div class="question">
-        <div class="question-intro">
-          <h2>E depois de aprender, qual é o seu <span class="theme">plano</span>?</h2>
-        </div>
-        <div class="options" data-name="meta">
-          <button type="button" class="option"><span class="option-emoji">💌</span><span class="option-label">Fazer por prazer, como hobby</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">💸</span><span class="option-label">Começar a vender minhas peças</span><span class="option-icon arrow"></span></button>
-          <button type="button" class="option"><span class="option-emoji">📈</span><span class="option-label">Melhorar as vendas do artesanato que já faço</span><span class="option-icon arrow"></span></button>
-        </div>
+    <!-- 9 · P5 QUANDO -->
+    <div class="q-screen" data-step="q5">
+      <div class="q-num"></div>
+      <h2>Para quando você quer a sua primeira peça pronta?</h2>
+      <div class="q-opts" data-q="when">
+        <button type="button" class="q-opt" data-v="natal"><span class="q-opt-icon">🎄</span>Para o Natal, pra dar de presente</button>
+        <button type="button" class="q-opt" data-v="logo"><span class="q-opt-icon">⚡</span>O quanto antes</button>
+        <button type="button" class="q-opt" data-v="data"><span class="q-opt-icon">🎉</span>Para uma data especial (aniversário, batizado, casamento…)</button>
+        <button type="button" class="q-opt" data-v="calma"><span class="q-opt-icon">🌿</span>Não tenho pressa</button>
       </div>
-      <div class="text"><p class="small">Suas respostas ajudam a montar um plano do seu jeito.</p></div>
-    </section>
+      <p class="q-note">Responda com o coração. Isso define a sua primeira peça.</p>
+    </div>
 
-    <!-- ============ ETAPA 07 — MÚLTIPLA ESCOLHA ============ -->
-    <section class="step" data-step="7">
-      <div class="question">
-        <div class="question-intro">
-          <h2>Quais peças você gostaria de <span class="theme">fazer</span>?</h2>
-          <p class="muted">Pode marcar mais de uma</p>
-        </div>
-        <div class="options" data-name="estilo" data-multiple>
-          <button type="button" class="option"><span class="option-emoji">🖼️</span><span class="option-label">Quadros decorativos</span><span class="option-icon check"></span></button>
-          <button type="button" class="option"><span class="option-emoji">👼</span><span class="option-label">Quadros religiosos</span><span class="option-icon check"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🔠</span><span class="option-label">Nomes e letras decoradas</span><span class="option-icon check"></span></button>
-          <button type="button" class="option"><span class="option-emoji">💐</span><span class="option-label">Flores e buquês</span><span class="option-icon check"></span></button>
-          <button type="button" class="option"><span class="option-emoji">💌</span><span class="option-label">Cartões e convites</span><span class="option-icon check"></span></button>
-          <button type="button" class="option"><span class="option-emoji">📿</span><span class="option-label">Bijuterias e acessórios</span><span class="option-icon check"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🎁</span><span class="option-label">Chaveiros e lembrancinhas</span><span class="option-icon check"></span></button>
-          <button type="button" class="option"><span class="option-emoji">🤩</span><span class="option-label">Quero aprender de tudo</span><span class="option-icon check"></span></button>
-        </div>
+    <!-- 10 · REVELAÇÃO: NATAL / PRAZO -->
+    <div class="q-screen inter" data-step="i5">
+      <div class="q-step">Etapa 7 de 7 · Plano completo</div>
+      <div class="xmas-card">
+        <div class="label"><svg class="ic"><use href="#i-gift"/></svg>O Natal está chegando</div>
+        <p class="xmas-kicker">E o presente pode ser feito por você.</p>
+        <h2 id="i5Title"></h2>
+        <p id="i5Text"></p>
+        <img src="assets/pick-natale.webp" alt="Guirlanda de Natal em Quilling" width="440" height="440" loading="lazy">
       </div>
-      <div class="text"><p class="small">Suas respostas ajudam a montar um plano do seu jeito.</p></div>
-      <div class="btn-wrap pulse">
-        <button type="button" class="btn" data-next data-requires="estilo">Continuar</button>
+      <button type="button" class="btn pulse" data-next>Ver meu resultado →</button>
+      <p class="q-micro">Pronto. Seu plano personalizado está na próxima tela.</p>
+    </div>
+
+    <!-- 11 · CARREGANDO -->
+    <div class="q-screen" data-step="load">
+      <div class="q-loading">
+        <h2>Montando o seu plano…</h2>
+        <div class="q-dots"><div class="q-dot"></div><div class="q-dot"></div><div class="q-dot"></div></div>
+        <div class="q-ls"><svg class="ic"><use href="#i-check"/></svg>Perfil criativo identificado</div>
+        <div class="q-ls"><svg class="ic"><use href="#i-check"/></svg>Primeira peça escolhida</div>
+        <div class="q-ls"><svg class="ic"><use href="#i-check"/></svg>Tempo e objetivo calculados</div>
+        <div class="q-ls"><svg class="ic"><use href="#i-check"/></svg>Plano personalizado pronto</div>
+        <p class="q-ls q-ls-last">Preparando a sua oferta de hoje…</p>
       </div>
-    </section>
-
-    <!-- ============ ETAPA 08 — OBJEÇÃO: JEITO ============ -->
-    <section class="step" data-step="8">
-      <div class="text">
-        <h2>Preciso ter <span class="theme">jeito para artesanato</span>?</h2>
-      </div>
-
-      <div class="image" style="aspect-ratio: 474 / 632;">
-        <img src="assets/moldes.webp" alt="Peça de Quilling sendo montada sobre um molde" width="474" height="632" loading="lazy">
-      </div>
-
-      <div class="text">
-        <h2><span class="hl">Não precisa.</span></h2>
-        <p>No meu método você trabalha em cima de um <strong>molde</strong>. É só enrolar e modelar as tiras de papel e colar cada uma no lugar indicado, como se estivesse completando um desenho.</p>
-        <p>Toda peça do curso segue esse mesmo processo. Então, depois que você faz a primeira, <strong>as próximas ficam cada vez mais fáceis</strong>. Muitas alunas nunca tinham feito nenhum artesanato antes.</p>
-      </div>
-
-      <div class="space-1"></div>
-
-      <div class="btn-wrap pulse success">
-        <button type="button" class="btn" data-next>Quero aprender com moldes</button>
-      </div>
-    </section>
-
-    <!-- ============ ETAPA 09 — OBJEÇÃO: MATERIAL ============ -->
-    <section class="step" data-step="9">
-      <div class="text">
-        <h2>E o <span class="theme">material</span>, é caro?</h2>
-        <h2><span class="hl">Bem pelo contrário.</span></h2>
-        <p>Você encontra o kit básico na Shopee ou em qualquer armarinho por <strong>menos de R$ 15</strong>. Com 300 tiras dá para fazer cerca de <strong>30 peças</strong>.</p>
-      </div>
-
-      <div class="image" style="aspect-ratio: 1191 / 570;">
-        <img src="assets/material.webp" alt="Kit com 300 tiras de papel coloridas para Quilling" width="1191" height="570" loading="lazy">
-      </div>
-
-      <div class="text">
-        <p>Ou seja, você começa gastando muito pouco e sem precisar comprar ferramentas caras.</p>
-      </div>
-
-      <div class="btn-wrap pulse success">
-        <button type="button" class="btn" data-next>Continuar</button>
-      </div>
-    </section>
-
-    <!-- ============ ETAPA 10 — DEPOIMENTOS ============ -->
-    <section class="step" data-step="10">
-      <div class="text">
-        <h2>Veja o que dizem as alunas do <span class="hl">Universo do Quilling</span></h2>
-      </div>
-
-      <div class="image" style="aspect-ratio: 500 / 538;">
-        <img src="assets/alunas-whatsapp.webp" alt="Mensagens de alunas no WhatsApp" width="500" height="538" loading="lazy">
-      </div>
-
-      <p class="note center">Relatos individuais de alunas. Os resultados variam de pessoa para pessoa, e não há garantia de vendas ou renda.</p>
-
-      <div class="space-1"></div>
-
-      <div class="btn-wrap pulse success bubble">
-        <button type="button" class="btn" data-next>Quero fazer parte</button>
-      </div>
-    </section>
-
-    <!-- ============ ETAPA 11 — CARREGANDO ============ -->
-    <section class="step" data-step="11" data-loading="7">
-      <div class="text">
-        <h2>Só mais um <span class="theme">instante</span></h2>
-        <p class="center">Estou montando seu plano de acordo com o seu tempo e com as peças que você escolheu.</p>
-      </div>
-
-      <div class="space-1"></div>
-
-      <div class="loading">
-        <div class="loading-bar-wrap">
-          <div class="loading-head">
-            <div>Montando seu plano</div>
-            <div id="loadingPercent">0%</div>
-          </div>
-          <div class="loading-bar"><div class="loading-fill" id="loadingFill"></div></div>
-        </div>
-        <div class="loading-desc"><p data-phrases="Separando as aulas para iniciantes…|Escolhendo os primeiros moldes…|Ajustando o plano ao seu tempo…">Separando as aulas para iniciantes…</p></div>
-      </div>
-    </section>
-
-    <!-- ============ ETAPA 12 — OFERTA ============ -->
-    <section class="step" data-step="12">
-      <div class="text">
-        <h2>Pronto! Seu plano no <span class="hl">Universo do Quilling</span> está montado</h2>
-        <p class="center">Veja tudo o que você vai receber:</p>
-      </div>
-
-      <div class="alert alert-light">
-        <div class="alert-body">
-          <p>✅ <strong>Videoaulas passo a passo:</strong> você me vê fazendo cada peça, do primeiro enrolado ao acabamento, e vai fazendo junto.</p>
-          <p>✅ <strong>Peças para todos os gostos:</strong> quadros decorativos e religiosos, flores, cartões, convites, chaveiros, acessórios e lembrancinhas.</p>
-          <p>✅ <strong>Plano no aplicativo:</strong> as aulas organizadas de acordo com o tempo que você tem por dia.</p>
-          <p>✅ <strong>Ideias e inspirações:</strong> combinações de cores e modelos para você nunca ficar sem saber o que fazer.</p>
-          <p>✅ <strong>Acesso vitalício:</strong> assista quando quiser e quantas vezes precisar.</p>
-        </div>
-      </div>
-
-      <div class="space-1"></div>
-
-      <div class="alert alert-light">
-        <div class="alert-body">
-          <h3>Extra: para quem quer <span class="theme">vender</span></h3>
-          <p>💡 Como calcular o preço de cada peça sem ter prejuízo</p>
-          <p>💡 Onde e como divulgar para conseguir as primeiras vendas</p>
-          <p>💡 Como vender nas redes sociais e em marketplaces</p>
-          <p>💡 Como organizar sua produção para atender mais encomendas</p>
-          <p class="note"><em>Os resultados variam de pessoa para pessoa. Não há garantia de vendas ou renda.</em></p>
-        </div>
-      </div>
-
-      <div class="space-1"></div>
-
-      <div class="text">
-        <h2>Algumas das <span class="theme">peças que você vai aprender</span> a fazer:</h2>
-      </div>
-
-      <div class="slider carousel" data-slider="carousel" data-autoplay="2000">
-        <div class="slider-viewport">
-          <div class="slider-track">
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-01.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-02.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-03.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-04.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-05.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-06.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-07.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-08.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-09.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-            <div class="slide"><div class="carousel-item"><img src="assets/peca-10.webp" alt="Peça de Quilling" width="540" height="675" loading="lazy"></div></div>
-          </div>
-        </div>
-        <div class="slider-dots"><div class="slider-dots-track"></div></div>
-      </div>
-
-      <div class="space-1"></div>
-
-      <div class="text">
-        <h2>🎁 E, se você entrar hoje, leva <span class="theme">4 bônus de presente</span>:</h2>
-        <p><span class="tag-green">Bônus 1</span> <strong>Calculadora de preços:</strong> você coloca seus custos e ela mostra quanto cobrar por cada peça.</p>
-        <p><span class="tag-green">Bônus 2</span> <strong>Assistente de dúvidas 24h:</strong> travou em alguma etapa? Pergunte a qualquer hora e receba a orientação na hora.</p>
-        <p><span class="tag-green">Bônus 3</span> <strong>Lista de fornecedores:</strong> onde comprar material bom, com segurança e pagando menos.</p>
-        <p><span class="tag-green">Bônus 4</span> <strong>50 moldes prontos:</strong> é só imprimir e começar a praticar.</p>
-      </div>
-
-      <div class="space-2"></div>
-
-      <div class="price" id="price">
-        <div class="price-featured">Pagamento único, sem mensalidade</div>
-        <div class="price-body">
-          <h3>Universo do Quilling <span class="theme">+ 4 bônus</span></h3>
-          <div class="price-amount"><span>R$</span>37,90</div>
-          <p class="price-note">Uma única vez, e o acesso é seu para sempre.</p>
-          <div class="btn-wrap pulse success bubble">
-            <a class="btn checkout-link" href="https://pay.wiapy.com/dM40GAgsxM6P" target="_blank" rel="noopener">Quero meu acesso agora</a>
-          </div>
-          <p class="price-micro">Acesso imediato por e-mail • 7 dias de garantia</p>
-        </div>
-      </div>
-
-      <div class="space-1"></div>
-
-      <div class="image" style="aspect-ratio: 500 / 150;">
-        <img src="assets/garantia.webp" alt="7 dias de garantia — teste sem compromisso" width="500" height="150" loading="lazy">
-      </div>
-
-      <div class="space-1"></div>
-
-      <div class="image" style="aspect-ratio: 700 / 100;">
-        <img src="assets/pagamento-seguro.webp" alt="Compra 100% segura" width="700" height="100" loading="lazy">
-      </div>
-
-      <div class="space-2"></div>
-
-      <div class="image" style="aspect-ratio: 1 / 1;">
-        <img src="assets/larissa.webp" alt="Larissa Nakamura" width="900" height="900" loading="lazy">
-      </div>
-
-      <div class="text">
-        <h2>Prazer, eu sou a <span class="theme">Larissa Nakamura</span></h2>
-        <p class="center"><strong>Criadora do Universo do Quilling</strong></p>
-        <p>Minha história com o artesanato começou olhando minha mãe fazer crochê. Eu achava lindo, mas difícil demais para mim.</p>
-        <p>Foi aí que conheci o Quilling. Com tiras de papel e um pouco de paciência, eu consegui criar peças que pareciam feitas por uma profissional. Me apaixonei e não parei mais: <strong>quadros, lembrancinhas, cartões, convites…</strong> ✨</p>
-        <p>Com o tempo me aperfeiçoei no acabamento e na combinação de cores, e aprendi a vender o que eu fazia. Desde 2018 eu vivo do Quilling, e hoje já ensinei <strong>mais de 3 mil alunas</strong>.</p>
-        <p>Criei este curso para te mostrar o caminho que eu gostaria de ter tido no começo: simples, sem enrolação e com cada detalhe mostrado em vídeo.</p>
-      </div>
-
-      <div class="space-1"></div>
-
-      <div class="text">
-        <h3>Veja o que as alunas da <span class="theme">primeira turma</span> estão falando:</h3>
-      </div>
-
-      <div class="slider quotes" data-slider="quotes">
-        <div class="slider-track">
-          <div class="slide">
-            <div class="quote">
-              <img class="quote-avatar" src="assets/dep-ivanilde.webp" alt="" width="40" height="40" loading="lazy">
-              <div>
-                <div class="stars" aria-label="5 estrelas"></div>
-                <div class="quote-name">Ivanilde Fonseca</div>
-                <div class="quote-text">Nunca tinha feito Quilling antes e achei que era muito difícil. Seguindo o passo a passo do aplicativo, fiz minha primeira peça no terceiro dia. Não sei se é porque o aplicativo é personalizado ou porque a Larissa mostra cada detalhe nos vídeos</div>
-              </div>
-            </div>
-          </div>
-          <div class="slide">
-            <div class="quote">
-              <img class="quote-avatar" src="assets/dep-marcela.webp" alt="" width="40" height="40" loading="lazy">
-              <div>
-                <div class="stars" aria-label="5 estrelas"></div>
-                <div class="quote-name">Marcela Baptista</div>
-                <div class="quote-text">O método dos moldes facilita demais. Não fica aquela bagunça de informações. Achei que ia ficar perdida, mas o jeito que a Larissa ensina nas videoaulas, fica muito mais facil de aprender, eu amei! recomendo pra todas minhas amigas!</div>
-              </div>
-            </div>
-          </div>
-          <div class="slide">
-            <div class="quote">
-              <img class="quote-avatar" src="assets/dep-lucimara.webp" alt="" width="40" height="40" loading="lazy">
-              <div>
-                <div class="stars" aria-label="5 estrelas"></div>
-                <div class="quote-name">Lucimara Mendes</div>
-                <div class="quote-text">Consegui vender a minha primeira peça em 9 dias, to encantada!!! Já fiz 2 quadros, o primeiro ficou pra mim e o segundo eu vendi. E foi muito fácil de vender, é como a Larissa disse, é só fazer a primeira peça, ai eu postei ela no instagram e choveu de gente querendo comprar, surreal de bom!</div>
-              </div>
-            </div>
-          </div>
-          <div class="slide">
-            <div class="quote">
-              <img class="quote-avatar" src="assets/dep-luana.webp" alt="" width="40" height="40" loading="lazy">
-              <div>
-                <div class="stars" aria-label="5 estrelas"></div>
-                <div class="quote-name">Luana Martins</div>
-                <div class="quote-text">O que eu mais gostei é que a Larissa pega e ensina direto e objetiva. Nada daquelas coisas que fica enrolando pra ensinar, ela mostra nas videoaulas como fazer cada passo, são várias peças que você aprende fazer só olhando o vídeo, vendo ela fazer e você vai fazendo igual. Sério, muito simples</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <p class="note center">Relatos individuais de alunas. Os resultados variam de pessoa para pessoa, e não há garantia de vendas ou renda.</p>
-
-      <div class="space-1"></div>
-
-      <div class="text">
-        <h2>Ficou com alguma <span class="theme">dúvida</span>?</h2>
-      </div>
-
-      <div class="faq">
-        <div class="faq-item open">
-          <button type="button" class="faq-question"><span>Preciso ter experiência com Quilling?</span><i class="faq-icon"></i></button>
-          <div class="faq-answer"><div><div class="faq-answer-inner">
-            <p><strong>Não.</strong> O curso foi feito para quem está começando do zero. Você aprende com moldes e acompanha cada etapa em vídeo, fazendo junto comigo.</p>
-          </div></div></div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question"><span>As aulas são em vídeo ou por escrito?</span><i class="faq-icon"></i></button>
-          <div class="faq-answer"><div><div class="faq-answer-inner">
-            <p><strong>Em vídeo</strong>, do começo ao fim de cada peça. Você pode pausar, voltar e rever quantas vezes quiser.</p>
-          </div></div></div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question"><span>Quanto tempo por dia eu preciso?</span><i class="faq-icon"></i></button>
-          <div class="faq-answer"><div><div class="faq-answer-inner">
-            <p>Com <strong>20 a 30 minutos por dia</strong> já dá para acompanhar as aulas e fazer suas peças. O plano se ajusta ao seu tempo, sem pressão.</p>
-          </div></div></div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question"><span>O acesso é vitalício?</span><i class="faq-icon"></i></button>
-          <div class="faq-answer"><div><div class="faq-answer-inner">
-            <p><strong>Sim.</strong> Você paga uma única vez, sem mensalidade e sem cobranças futuras.</p>
-          </div></div></div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question"><span>Como eu recebo o acesso?</span><i class="faq-icon"></i></button>
-          <div class="faq-answer"><div><div class="faq-answer-inner">
-            <p>Assim que o pagamento for aprovado, o acesso chega no <strong>e-mail que você usou na compra</strong>.</p>
-            <p>Se não encontrar, confira também a caixa de spam e o lixo eletrônico.</p>
-          </div></div></div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question"><span>E se eu não gostar?</span><i class="faq-icon"></i></button>
-          <div class="faq-answer"><div><div class="faq-answer-inner">
-            <p>Você tem <strong>7 dias de garantia</strong>. Se não ficar satisfeita, é só pedir o reembolso nesse prazo e devolvemos 100% do valor, sem burocracia.</p>
-          </div></div></div>
-        </div>
-      </div>
-
-      <div class="space-2"></div>
-
-      <div class="text">
-        <h2>Sua primeira peça pode ficar pronta <span class="theme">ainda nesta semana</span>.</h2>
-      </div>
-
-      <div class="btn-wrap pulse success bubble">
-        <a class="btn checkout-link" href="https://pay.wiapy.com/dM40GAgsxM6P" target="_blank" rel="noopener">Quero começar meu Quilling</a>
-      </div>
-      <p class="muted">Pagamento único de R$ 37,90 • 7 dias de garantia</p>
-
-      <!-- Botão fixo: aparece quando o bloco de preço entra na tela -->
-      <div class="fixed-cta" id="fixedCta" hidden>
-        <div class="fixed-cta-inner">
-          <div class="btn-wrap pulse success">
-            <a class="btn checkout-link" href="https://pay.wiapy.com/dM40GAgsxM6P" target="_blank" rel="noopener">Quero meu acesso agora</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
 
   </div>
+</div>
 
-  <div class="quiz-footer-space"></div>
-</main>
+<!-- ============================================================
+     RESULTADO + OFERTA
+     ============================================================ -->
+<div id="resultPhase">
+  <div class="topbar">🎄 Condição especial de Natal · encerra hoje à meia-noite · termina em <b id="timer">--:--:--</b></div>
+  <div class="strips thin"></div>
+
+  <section class="result-hero">
+    <div class="wrap center">
+      <div style="margin-bottom:18px"><span class="logo lg"><img src="assets/simbolo.webp" alt="" width="46" height="46"><span style="text-align:left">Universo do<i>Quilling</i></span></span></div>
+      <div class="label" style="display:flex;justify-content:center"><svg class="ic"><use href="#i-check"/></svg>Seu plano está pronto</div>
+      <div class="result-type" id="rType"></div>
+      <h1 id="rHeadline"></h1>
+      <p class="sub" id="rSub"></p>
+      <div class="plan-sum">
+        <h3>O seu plano personalizado</h3>
+        <ul id="rPlan"></ul>
+      </div>
+      <a href="#oferta" class="btn pulse">Quero começar agora · R$ 37,90<small>Acesso imediato · Garantia de 7 dias · pagamento único</small></a>
+      <div class="proof">
+        <div class="avatars"><img src="assets/dep-juliana.webp" alt="" width="34" height="34"><img src="assets/dep-camila.webp" alt="" width="34" height="34"><img src="assets/dep-debora.webp" alt="" width="34" height="34"><img src="assets/dep-marcela.webp" alt="" width="34" height="34"></div>
+        <div>Escolhido por <b>mais de 3.000 alunas</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><h2>Esse curso é <em class="it">pra você?</em></h2></div>
+      <div class="fit">
+        <div class="fit-card yes">
+          <h3>Esse curso é pra você se…</h3>
+          <ul>
+            <li><svg class="ic"><use href="#i-check"/></svg>Você nunca fez Quilling e quer começar do jeito certo</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Você já tentou com vídeos soltos e se perdeu no meio</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Você quer um presente personalizado sem gastar fortuna</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Você quer uma renda extra que caiba na sua rotina</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Você tem 20 minutos por dia (nem precisa ser todo dia)</li>
+          </ul>
+        </div>
+        <div class="fit-card no">
+          <h3>Não é pra você se…</h3>
+          <ul>
+            <li><svg class="ic"><use href="#i-close"/></svg>Você quer resultado sem assistir às aulas</li>
+            <li><svg class="ic"><use href="#i-close"/></svg>Você não quer colocar a mão no papel (aqui a gente FAZ)</li>
+            <li><svg class="ic"><use href="#i-close"/></svg>Você procura um curso de nível avançado (este é do zero ao primeiro resultado)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head"><h2>Sozinha no YouTube <em class="it">vs.</em> com o Universo do Quilling</h2></div>
+      <div class="fit">
+        <div class="fit-card no">
+          <h3>Sozinha, no YouTube</h3>
+          <ul>
+            <li><svg class="ic"><use href="#i-close"/></svg>Vídeos picados, cada um de um jeito</li>
+            <li><svg class="ic"><use href="#i-close"/></svg>Você não sabe o que comprar</li>
+            <li><svg class="ic"><use href="#i-close"/></svg>Ninguém responde quando trava</li>
+            <li><svg class="ic"><use href="#i-close"/></svg>Meses de tentativa e erro (e material no lixo)</li>
+          </ul>
+        </div>
+        <div class="fit-card yes">
+          <h3>Com o Universo do Quilling</h3>
+          <ul>
+            <li><svg class="ic"><use href="#i-check"/></svg>Um caminho na ordem certa, do primeiro rolinho ao acabamento</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Moldes impressos: é só seguir</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Suporte 24h pra quando travar</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>Primeira peça em poucos dias, não em meses</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label"><svg class="ic"><use href="#i-chat"/></svg>O que as alunas dizem</div>
+        <h2>Não precisa acreditar em mim. <em class="it">Acredite nelas.</em></h2>
+        <p>Mensagens reais que recebo no WhatsApp:</p>
+      </div>
+      <img class="wpp" src="assets/alunas-whatsapp.webp" alt="Mensagens de alunas no WhatsApp mostrando as primeiras peças" width="500" height="538" loading="lazy">
+      <div class="tests collapsed" id="tests">
+        <div class="test"><p>O método dos moldes facilita demais. Não fica aquela bagunça de informações. Achei que ia ficar perdida, mas do jeito que a Larissa ensina nas videoaulas fica muito mais fácil de aprender. Eu amei! Recomendo pra todas as minhas amigas!</p>
+          <div class="test-top"><img src="assets/dep-marcela.webp" alt="" width="42" height="42" loading="lazy"><div><div class="test-name">Marcela Baptista</div><div class="stars" data-stars></div></div></div></div>
+        <div class="test"><p>Nunca tinha feito Quilling antes e achei que era muito difícil. Seguindo o passo a passo do aplicativo, fiz minha primeira peça no terceiro dia. A Larissa mostra cada detalhe nos vídeos.</p>
+          <div class="test-top"><img src="assets/dep-ivanilde.webp" alt="" width="42" height="42" loading="lazy"><div><div class="test-name">Ivanilde Fonseca</div><div class="stars" data-stars></div></div></div></div>
+        <div class="test"><p>O que eu mais gostei é que a Larissa ensina direto e objetiva, sem enrolação. Ela mostra nas videoaulas como fazer cada passo, você vai vendo ela fazer e faz igual. Sério, muito simples.</p>
+          <div class="test-top"><img src="assets/dep-luana.webp" alt="" width="42" height="42" loading="lazy"><div><div class="test-name">Luana Martins</div><div class="stars" data-stars></div></div></div></div>
+        <div class="test"><p>Fiz dois quadrinhos: o primeiro guardei pra mim, o segundo vendi depois de 9 dias. Postei no Instagram e muita gente me pediu pra comprar!</p>
+          <div class="test-top"><img src="assets/dep-lucimara.webp" alt="" width="42" height="42" loading="lazy"><div><div class="test-name">Lucimara M.</div><div class="stars" data-stars></div></div></div></div>
+        <div class="test"><p>Amo artesanato, mas pelo Quilling eu tenho um carinho especial. Cada peça é única e em mais ou menos uma hora você já vê o resultado final. Amo essa rapidez!</p>
+          <div class="test-top"><img src="assets/dep-debora.webp" alt="" width="42" height="42" loading="lazy"><div><div class="test-name">Débora M.</div><div class="stars" data-stars></div></div></div></div>
+        <div class="test"><p>Eu queria um trabalho manual diferente do comum e descobri a filigrana de papel. É relaxante, fácil e as peças ficam simplesmente LINDAS!</p>
+          <div class="test-top"><img src="assets/dep-juliana.webp" alt="" width="42" height="42" loading="lazy"><div><div class="test-name">Juliana N.</div><div class="stars" data-stars></div></div></div></div>
+      </div>
+      <button type="button" class="more-btn" id="moreTests">Ver mais depoimentos</button>
+      <p class="small muted center mt">Relatos individuais de alunas. Os resultados variam de pessoa para pessoa, e não há garantia de vendas ou renda.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="bio">
+        <img class="bio-img" src="assets/larissa.webp" alt="Larissa Nakamura, criadora do Universo do Quilling" width="900" height="900" loading="lazy">
+        <div>
+          <div class="label"><svg class="ic"><use href="#i-coil"/></svg>Sua professora</div>
+          <h2>Prazer, eu sou a <em class="it">Larissa</em></h2>
+          <p class="mt">Minha história com o artesanato começou olhando minha mãe fazer crochê. Eu achava lindo, mas difícil demais para mim. Foi aí que conheci o Quilling: com tiras de papel eu consegui criar peças que pareciam feitas por uma profissional.</p>
+          <p>Me apaixonei e não parei mais: decorações, quadros, lembrancinhas, cartões e convites personalizados. Me especializei em acabamento, combinação de cores e vendas, e desde 2018 vivo do Quilling.</p>
+          <p>Hoje já ensinei <strong>mais de 3 mil alunas</strong>, e criei este curso para te mostrar o caminho que eu gostaria de ter tido no começo: simples, sem enrolação e com cada detalhe mostrado em vídeo.</p>
+          <div class="sign">Larissa Nakamura</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap cheap">
+      <div class="sec-head" style="margin-bottom:18px"><h2>"Se é tão bom, <em class="it">por que é barato?</em>"</h2></div>
+      <p>Porque o curso é 100% digital: sem estoque, sem envio, sem custo de loja. O que sobra vai pra você.</p>
+      <p>E porque eu quero que o preço <strong>NUNCA</strong> seja o motivo de você não começar.</p>
+      <div class="cheap-box">
+        <b>R$ 37,90 é:</b>
+        <ul>
+          <li>menos que um rodízio de pizza</li>
+          <li>menos que 2 cafés na padaria</li>
+          <li>menos que UM presente comprado pronto</li>
+        </ul>
+      </div>
+      <p class="center"><strong>E é pagamento único. Sem mensalidade. Sem pegadinha.</strong></p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label"><svg class="ic"><use href="#i-gift"/></svg>Inclusos no seu acesso</div>
+        <h2>Entrando hoje, você leva <em class="it">4 bônus de presente</em></h2>
+      </div>
+      <div class="bonus"><div class="bonus-side"><svg class="ic"><use href="#i-template"/></svg>BÔNUS 1</div><div class="bonus-body"><h3>50 moldes prontos para imprimir</h3><p>Você imprime e já começa a treinar as técnicas na prática, sem precisar desenhar nada.</p><div class="bonus-val"><s>Valor R$ 47</s> GRÁTIS hoje</div></div></div>
+      <div class="bonus"><div class="bonus-side"><svg class="ic"><use href="#i-chat"/></svg>BÔNUS 2</div><div class="bonus-body"><h3>Suporte inteligente 24h</h3><p>Travou em alguma etapa? Pergunte a qualquer hora e receba a orientação na hora.</p><div class="bonus-val"><s>Valor R$ 37</s> GRÁTIS hoje</div></div></div>
+      <div class="bonus"><div class="bonus-side"><svg class="ic"><use href="#i-calc"/></svg>BÔNUS 3</div><div class="bonus-body"><h3>Calculadora de precificação</h3><p>Coloque seus custos e ela mostra quanto cobrar em cada peça, sem ter prejuízo.</p><div class="bonus-val"><s>Valor R$ 27</s> GRÁTIS hoje</div></div></div>
+      <div class="bonus"><div class="bonus-side"><svg class="ic"><use href="#i-shop"/></svg>BÔNUS 4</div><div class="bonus-body"><h3>Lista de fornecedores</h3><p>Onde comprar material de qualidade, com segurança e pagando menos.</p><div class="bonus-val"><s>Valor R$ 37</s> GRÁTIS hoje</div></div></div>
+    </div>
+  </section>
+
+  <section id="oferta">
+    <div class="wrap wide">
+      <div class="sec-head">
+        <div class="label"><svg class="ic"><use href="#i-coil"/></svg>Seu acesso completo</div>
+        <h2>Comece hoje com a <em class="it">condição especial de Natal</em></h2>
+        <p>A oferta termina em <b id="timer2" style="color:var(--wine);font-variant-numeric:tabular-nums">--:--:--</b></p>
+      </div>
+      <div class="plan">
+        <div class="plan-badge">ACESSO COMPLETO + 4 BÔNUS</div>
+        <div class="plan-name">Universo do Quilling</div>
+        <div class="plan-img"><img src="assets/oferta-produto.webp" alt="Universo do Quilling: curso completo com videoaulas, moldes e 4 bônus exclusivos" width="1254" height="1254" loading="lazy"></div>
+        <div class="plan-price"><span class="plan-from">De <s>R$ 245</s> por</span><span class="amt"><sup>R$</sup>37<sup>,90</sup></span></div>
+        <p class="plan-note">Pagamento único · sem mensalidades</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg><strong>Videoaulas passo a passo</strong></li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Método com moldes, mesmo do zero</li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Plano no aplicativo</strong> de acordo com o seu tempo</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Ideias e inspirações de cores e modelos</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Módulo para quem quer vender</li>
+          <li class="gift"><svg class="ic"><use href="#i-gift"/></svg>Bônus 1: 50 moldes prontos para imprimir</li>
+          <li class="gift"><svg class="ic"><use href="#i-gift"/></svg>Bônus 2: Suporte inteligente 24h</li>
+          <li class="gift"><svg class="ic"><use href="#i-gift"/></svg>Bônus 3: Calculadora de precificação</li>
+          <li class="gift"><svg class="ic"><use href="#i-gift"/></svg>Bônus 4: Lista de fornecedores</li>
+          <li><svg class="ic"><use href="#i-check"/></svg><strong>Acesso vitalício</strong></li>
+        </ul>
+        <a href="#" class="btn pulse" data-checkout>Quero meu acesso agora · R$ 37,90<small>Acesso imediato por e-mail</small></a>
+        <div class="secure"><svg class="ic"><use href="#i-lock"/></svg>Pagamento seguro e criptografado</div>
+        <img class="pay-img" src="assets/pagamento-seguro.webp" alt="Compra 100% segura: cartão, Pix e boleto" width="700" height="100" loading="lazy">
+      </div>
+      <div class="steps">
+        <h3>O que acontece quando você clica:</h3>
+        <ol>
+          <li><svg class="ic"><use href="#i-lock"/></svg>Você paga uma única vez (R$ 37,90)</li>
+          <li><svg class="ic"><use href="#i-mail"/></svg>Recebe o acesso no e-mail na hora</li>
+          <li><svg class="ic"><use href="#i-phone"/></svg>Assiste pelo celular ou computador</li>
+          <li><svg class="ic"><use href="#i-play"/></svg>Começa a primeira aula hoje mesmo</li>
+        </ol>
+      </div>
+      <p class="warn">⚠️ Os 4 bônus são da condição de hoje. Depois da meia-noite, o valor volta ao normal e os bônus saem da oferta.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap guar">
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="ring" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs>
+          <circle cx="100" cy="100" r="96" fill="#E9B23A"/>
+          <circle cx="100" cy="100" r="62" fill="#FFF6DC"/>
+          <g class="seal-ring"><text font-family="Inter" font-weight="800" font-size="13" fill="#3b2a00"><textPath href="#ring" textLength="486" lengthAdjust="spacing">SEU DINHEIRO DE VOLTA · GARANTIA TOTAL · </textPath></text></g>
+          <text x="100" y="110" text-anchor="middle" font-family="Fraunces" font-weight="800" font-size="56" fill="#3b2a00">7</text>
+          <text x="100" y="134" text-anchor="middle" font-family="Inter" font-weight="800" font-size="13" letter-spacing="2" fill="#3b2a00">DIAS</text>
+        </svg>
+      </div>
+      <h2>Risco <em class="it">zero</em> para você</h2>
+      <p>Entre, assista às aulas e faça suas primeiras peças. Se dentro de <strong>7 dias</strong> sentir que o curso não é pra você, é só pedir o reembolso e devolvemos <strong>100%</strong> do valor. Sem perguntas, sem burocracia, sem letra miúda.</p>
+      <p><strong>Ou seja: o risco é todo meu. Você só arrisca NÃO tentar.</strong></p>
+      <a href="#oferta" class="btn">Quero testar sem risco</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap faq">
+      <div class="sec-head"><div class="label"><svg class="ic"><use href="#i-coil"/></svg>Dúvidas frequentes</div><h2>Ficou com alguma <em class="it">dúvida?</em></h2></div>
+      <details><summary>Preciso ter experiência com artesanato?</summary><p>Não. O método foi criado para iniciantes absolutas. Você trabalha em cima dos moldes, seguindo o passo a passo em vídeo, mesmo que nunca tenha feito Quilling antes.</p></details>
+      <details><summary>As aulas são em vídeo?</summary><p>Sim. Todo o passo a passo é ensinado em videoaulas, do início ao fim, para que qualquer pessoa consiga fazer.</p></details>
+      <details><summary>Como recebo o meu acesso?</summary><p>Assim que o pagamento for aprovado, o acesso chega no e-mail usado na compra. Se não encontrar, confira também a caixa de spam e o lixo eletrônico.</p></details>
+      <details><summary>Consigo assistir pelo celular?</summary><p>Sim. Você assiste pelo celular, tablet ou computador, quando quiser.</p></details>
+      <details><summary>Quanto tempo por dia preciso me dedicar?</summary><p>O plano se adapta ao seu tempo. Com 20 a 30 minutos por dia já dá para acompanhar as aulas e começar a produzir suas peças, no seu ritmo. Nem precisa ser todo dia.</p></details>
+      <details><summary>É mensalidade?</summary><p>Não. É um pagamento único de R$ 37,90, sem cobranças futuras, e o acesso é vitalício.</p></details>
+      <details><summary>Posso vender as peças que eu fizer?</summary><p>Sim, as peças são suas. No curso você também aprende a precificar e a divulgar. Os resultados variam de pessoa para pessoa, e não há garantia de vendas ou renda.</p></details>
+      <details><summary>Como funciona a garantia?</summary><p>Você tem 7 dias de garantia, conforme o Código de Defesa do Consumidor. Se não gostar, é só pedir o reembolso dentro do prazo e o valor é devolvido integralmente.</p></details>
+      <details><summary>E se eu não tiver tempo?</summary><p>As aulas são curtas e ficam gravadas. Você faz 15 minutos hoje, continua amanhã. O acesso é vitalício.</p></details>
+      <details><summary>Preciso comprar material caro?</summary><p>Não. O kit básico sai por menos de R$ 15 e rende cerca de 30 peças.</p></details>
+    </div>
+  </section>
+
+  <section class="dark">
+    <div class="strips" style="position:absolute;top:0;left:0;right:0"></div>
+    <div class="wrap center">
+      <p class="final-kicker">Ameaça de perder o Natal é real.</p>
+      <h2>A sua primeira peça pode ficar pronta <em class="it">ainda esta semana</em></h2>
+      <p class="mt" style="color:#d8c8bb">Daqui a 3 meses, você pode estar com uma peça na mão — ou com o "eu queria ter começado" na cabeça.</p>
+      <ul class="recap">
+        <li><svg class="ic"><use href="#i-check"/></svg>Videoaulas passo a passo</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Método com moldes, mesmo do zero</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Plano no aplicativo, ideias e módulo de vendas</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>4 bônus de presente</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Acesso vitalício · pagamento único</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Garantia de 7 dias</li>
+      </ul>
+      <a href="#" class="btn pulse" data-checkout>Sim, quero meu acesso · R$ 37,90<small>Pagamento único · Garantia de 7 dias</small></a>
+      <p class="small mt" style="color:#d8c8bb">Condição especial de hoje · termina em <b id="timer3">--:--:--</b></p>
+      <div class="ps">
+        <p><b>P.S.:</b> O preço de R$ 37,90 e os 4 bônus são só de hoje. Amanhã você paga mais — ou espera o ano que vem.</p>
+        <p><b>P.P.S.:</b> A garantia é de 7 dias. Se não for pra você, você recebe tudo de volta. O único risco é continuar do jeito que está.</p>
+      </div>
+    </div>
+  </section>
+  <div class="strips"></div>
+
+  <footer>
+    <div class="wrap">
+      <nav><a href="sobre.html">Sobre e contato</a><a href="termos.html">Termos de Uso</a><a href="privacidade.html">Privacidade</a><a href="reembolso.html">Reembolso</a></nav>
+      <p>Produto 100% digital: nenhum item físico é enviado. Pagamento único, sem mensalidades.</p>
+      <p>Os resultados variam de pessoa para pessoa. Não há garantia de vendas ou renda.</p>
+      <p>Este site não faz parte da Meta Platforms, Inc. nem é endossado pela Meta. Facebook e Instagram são marcas registradas da Meta Platforms, Inc.</p>
+      <p>CNPJ 61.690.521/0001-02 · Suporte: suporte.universoquilling@gmail.com · WhatsApp +55 47 9986-2895</p>
+      <p>© <span id="year">2026</span> Universo do Quilling · Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="sticky" id="sticky"><a href="#oferta" class="btn">Quero começar · R$ 37,90</a></div>
+</div>
+
+<!-- Lightbox da galeria -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galeria de peças">
+  <button type="button" class="lb-close" id="lbClose" aria-label="Fechar"><svg class="ic"><use href="#i-close"/></svg></button>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior"><svg class="ic"><use href="#i-left"/></svg></button>
+  <img class="lb-img" id="lbImg" alt="">
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Próxima"><svg class="ic"><use href="#i-right"/></svg></button>
+  <div class="lb-cap" id="lbCap"></div>
+  <div class="lb-count" id="lbCount"></div>
+  <button type="button" class="btn" id="lbCta">Voltar ao quiz</button>
+</div>
 
 <script>
-(function () {
-  "use strict";
+var CHECKOUT = "https://pay.wiapy.com/dM40GAgsxM6P"; // R$ 37,90
 
-  // ALTERE O LINK PARA A PÁGINA QUE QUISER MOSTRAR QUANDO O USUÁRIO TENTAR SAIR
-  // DA ETAPA DE OFERTA (deixe vazio "" para desativar)
-  var BACK_REDIRECT_LINK = "oferta-especial.html";
+var GALLERY = [
+  {src: "assets/peca-02.webp", label: "Quadro com nome"},
+  {src: "assets/peca-03.webp", label: "Letra decorada"},
+  {src: "assets/peca-06.webp", label: "Coruja decorativa"},
+  {src: "assets/peca-08.webp", label: "Chaveiro"},
+  {src: "assets/etapa4.webp", label: "Flor de Natal"},
+  {src: "assets/peca-01.webp", label: "Quadro religioso"},
+  {src: "assets/peca-07.webp", label: "Nome com borboletas"},
+  {src: "assets/peca-04.webp", label: "Tartaruga decorativa"},
+  {src: "assets/peca-10.webp", label: "Letras decoradas"},
+  {src: "assets/peca-05.webp", label: "Inicial na moldura"},
+  {src: "assets/peca-09.webp", label: "Chaveiro de uva"}
+];
 
-  var steps = Array.prototype.slice.call(document.querySelectorAll(".step"));
-  var progress = document.getElementById("progress");
-  var progressFill = document.getElementById("progressFill");
-  var current = 0;
-  var answers = {};
+/* ===== Textos personalizados de cada tela de revelação ===== */
+var T = {
+  i1: {
+    presente: "Estes são presentes que você vai aprender a fazer com as próprias mãos — peças que ninguém encontra em loja e que ninguém esquece.",
+    casa:     "Estes são os cantinhos que a sua casa vai ganhar: quadros, iniciais e flores na moldura. Feitos por você, do zero.",
+    vender:   "Estas são as peças que mais saem: quadro com nome, chaveiro, lembrancinha de festa. Pequenas, baratas de produzir e fáceis de vender.",
+    relax:    "É isso que você cria nas suas pausas: enrolar papel é quase uma meditação — e no final sobra uma peça de verdade na sua mão."
+  },
+  i2: {
+    zero: "Começar do zero não é desvantagem. <em class='it'>É vantagem.</em>",
+    stop: "Dessa vez você vai <em class='it'>até o fim</em> (e sabe por quê).",
+    yt:   "O problema nunca foi você. <em class='it'>Era o método solto.</em>",
+    pro:  "Com a sua mão treinada, <em class='it'>você vai voar</em>."
+  },
+  i3: {
+    medo:   '<h2>Talento não é requisito. <em class="it">Molde é.</em></h2><p class="lead">Trabalhando em cima do molde impresso, cada tira tem o seu lugar exato. Muitas alunas nunca tinham feito NADA manual antes — e depois da primeira peça, cada uma fica mais fácil que a anterior.</p><div class="mini-test"><p>"Achei que ia ficar perdida, mas do jeito que a Larissa ensina nas videoaulas fica muito mais fácil de aprender. Recomendo pra todas as minhas amigas!"</p><div class="who"><img src="assets/dep-marcela.webp" alt="" width="36" height="36"><span>Marcela B.<span class="stars" data-stars></span></span></div></div>',
+    tempo:  '<h2><em class="it">20 minutos</em> por vez. É só isso.</h2><p class="lead">As aulas são curtas e você vai no seu ritmo, pelo celular, quando quiser. Uma peça pequena fica pronta em cerca de 1 hora — mesmo dividida em vários dias, sem pressa e sem culpa.</p><div class="mini-test"><p>"Cada peça é única e em mais ou menos uma hora você já vê o resultado final. Amo essa rapidez!"</p><div class="who"><img src="assets/dep-debora.webp" alt="" width="36" height="36"><span>Débora M.<span class="stars" data-stars></span></span></div></div>',
+    inicio: '<h2>Eu te pego pela mão <em class="it">desde o primeiro rolinho.</em></h2><p class="lead">Nada de adivinhar: nas videoaulas você vê o que comprar, como enrolar a primeira tira e como terminar a primeira peça. Passo a passo, na ordem certa.</p><div class="mini-test"><p>"A Larissa ensina direto e objetiva. Você vai vendo ela fazer cada passo no vídeo e faz igual. Sério, muito simples."</p><div class="who"><img src="assets/dep-luana.webp" alt="" width="36" height="36"><span>Luana M.<span class="stars" data-stars></span></span></div></div>'
+  },
+  iR: {
+    renda:     ["Renda extra", "O Quilling pode virar <em class='it'>dinheiro na sua mesa</em>", "São peças pequenas, de custo em centavos e com procura o ano inteiro. Você produz em casa, no seu horário. E no curso aprende a precificar e vender do jeito certo."],
+    liberdade: ["Liberdade de tempo", "Você trabalha quando quiser, <em class='it'>sem bater ponto</em>", "Sem horário fixo e sem sair de casa: as peças são feitas aos poucos, nos seus horários livres. E o curso te mostra como transformar isso em vendas."],
+    contas:    ["Ajuda nas contas", "Cada peça pode ser <em class='it'>um reforço no orçamento</em>", "O material custa centavos e peça personalizada tem procura o ano todo. No curso você aprende a calcular o preço certo — e a nunca vender no prejuízo."],
+    paz:       ["Seu momento", "Um momento só seu — que ainda pode <em class='it'>virar renda</em>", "Enrolar papel acalma, quase uma meditação. Muitas alunas começaram por hobby e descobriram que as pessoas queriam comprar as peças."]
+  },
+  i4: {
+    "20":  "\u201cOi! Com 15–20 minutos por vez já dá certo: as aulas são curtas e você continua de onde parou. Sem pressão.\u201d",
+    "60":  "\u201cOi! Com 30–60 minutos algumas vezes na semana, sua primeira peça fica pronta já nos próximos dias.\u201d",
+    longo: "\u201cOi! Com uma hora ou mais, você pode terminar sua primeira peça logo na primeira tentativa.\u201d",
+    fds:   "\u201cOi! Mesmo só no fim de semana: numa tarde você faz sua primeira peça do começo ao fim.\u201d"
+  },
+  i5: {
+    natal:  ["Dá tempo de sobra <em class='it'>para o Natal</em>", "Com o método dos moldes, a primeira peça fica pronta em poucos dias: enfeites, cartões e quadros com nome feitos com as suas mãos. Presente que não se compra — se faz."],
+    logo:   ["Sua primeira peça pode ficar pronta <em class='it'>esta semana</em>", "Acesso imediato: entra hoje, assiste à primeira aula e já começa. E, com o Natal chegando, ainda faz os seus presentes à mão."],
+    data:   ["Lembrancinhas e cartões <em class='it'>que ninguém esquece</em>", "Com as técnicas do curso você cria lembrancinhas, cartões e mimos para aniversários, batizados e casamentos. E no Natal, os presentes quem faz é você."],
+    calma:  ["Vá no seu ritmo — e ainda assim <em class='it'>chegue antes do Natal</em>", "O acesso é vitalício: você volta quando quiser. E, se der vontade, este ano os presentes de Natal quem faz é você."]
+  }
+};
 
-  /* ---------- Navegação entre etapas ---------- */
+var PROFILES = {
+  presente: {type: "Criadora de Presentes", head: "Você não vai comprar presente este ano. <em class='it'>Vai entregar.</em>", sub: "Quem você ama vai receber algo que ninguém encontra em loja — e que ninguém mais tem."},
+  casa:     {type: "Decoradora Criativa", head: "A sua casa vai ter cantinhos <em class='it'>com a sua assinatura</em>", sub: "Quadros, iniciais e flores na moldura que você troca a cada estação — feitos por você, do zero."},
+  vender:   {type: "Artesã Empreendedora", head: "A sua mesa de casa pode virar <em class='it'>a sua mesa de trabalho</em>", sub: "O curso tem módulo de precificação e vendas. Os resultados variam de pessoa para pessoa."},
+  relax:    {type: "Artista do Bem-Estar", head: "O Quilling vai ser o seu momento — <em class='it'>e ele vai virar peça</em>", sub: "Uma pausa criativa e relaxante, com algo de verdade pra mostrar no final."}
+};
+var FIRST = {presente: "Quadro com nome para presentear", casa: "Flor na moldura para a sala", vender: "Chaveiros e quadros com nome", relax: "Peônia em Quilling"};
+var TIME  = {"20": "15–20 minutos por vez", "60": "30–60 minutos, algumas vezes na semana", longo: "Sessões de uma hora ou mais", fds: "Uma tarde no fim de semana"};
+var DESEJO = {renda: "Renda extra trabalhando de casa", liberdade: "Mais liberdade de tempo", contas: "Ajudar nas contas de casa", paz: "Um momento só seu, criando arte"};
+var WHEN  = {natal: "Primeira peça pronta a tempo do Natal", logo: "Primeira peça pronta esta semana", data: "Pronta para a sua data especial", calma: "No seu ritmo, com acesso vitalício"};
 
-  function showStep(index) {
-    if (index < 0 || index >= steps.length) return;
-    var prev = steps[current];
-    var next = steps[index];
-    current = index;
+(function(){
+  var screens = [].slice.call(document.querySelectorAll(".q-screen"));
+  var cur = 0, ans = {}, hist = [];
+  var bar = document.getElementById("qBar"), back = document.getElementById("qBack");
+  function stars(root){ (root || document).querySelectorAll("[data-stars]").forEach(function(el){ el.innerHTML = new Array(6).join('<svg class="ic"><use href="#i-star"/></svg>'); }); }
 
-    prev.classList.remove("visible");
-    setTimeout(function () {
-      prev.classList.remove("active");
-      next.classList.add("active");
-      window.scrollTo(0, 0);
-      updateProgress();
-      // força o reflow para o fade-in acontecer
-      void next.offsetWidth;
-      next.classList.add("visible");
-      onEnter(next);
-    }, prev === next ? 0 : 200);
+  function render(step){
+    var g = ans.goal || "presente";
+    if (step === "i1"){
+      document.getElementById("i1Lead").textContent = T.i1[g];
+      document.getElementById("i1Fine").hidden = g !== "vender";
+    }
+    if (step === "i2") document.getElementById("i2Title").innerHTML = T.i2[ans.exp || "zero"];
+    if (step === "i3"){ var b = document.getElementById("i3Body"); b.innerHTML = T.i3[ans.block || "medo"]; stars(b); }
+    if (step === "iR"){
+      var r = T.iR[ans.desejo || "renda"];
+      document.getElementById("iRTag").textContent = r[0];
+      document.getElementById("iRTitle").innerHTML = r[1];
+      document.getElementById("iRLead").textContent = r[2];
+    }
+    if (step === "i4") document.getElementById("i4Msg").textContent = T.i4[ans.time || "20"];
+    if (step === "i5"){
+      var w = T.i5[ans.when || "natal"];
+      document.getElementById("i5Title").innerHTML = w[0];
+      document.getElementById("i5Text").textContent = w[1];
+    }
   }
 
-  function nextStep() {
-    showStep(current + 1);
+  function show(i, fromBack){
+    if (!fromBack) hist.push(cur);
+    screens[cur].classList.remove("active");
+    cur = i;
+    var s = screens[cur], step = s.getAttribute("data-step");
+    render(step);
+    s.classList.add("active");
+    bar.style.width = (cur / (screens.length - 1) * 100) + "%";
+    back.style.visibility = (cur > 0 && step !== "load") ? "visible" : "hidden";
+    window.scrollTo(0, 0);
+    if (window.clarity) clarity("event", "quiz_" + step);
+    if (step === "load") runLoading();
   }
 
-  function updateProgress() {
-    // a barra não aparece na capa nem na oferta
-    var hide = current === 0 || current === steps.length - 1;
-    progress.hidden = hide;
-    progressFill.style.width = ((current + 1) / steps.length) * 100 + "%";
-  }
+  /* Quem respondeu "preço dos materiais" vai direto para a tela de custo */
+  function skip(i){ return screens[i] && screens[i].getAttribute("data-step") === "i3" && ans.block === "custo"; }
+  function next(){ var i = cur + 1; if (skip(i)) i++; show(i); }
 
-  function onEnter(step) {
-    initSliders(step);
-    if (step.hasAttribute("data-loading")) startLoading(step);
-    if (step.querySelector("#fixedCta")) watchFixedCta();
-    // o back redirect só é ativado quando o lead chega na oferta
-    if (step === steps[steps.length - 1] && BACK_REDIRECT_LINK) setBackRedirect(BACK_REDIRECT_LINK);
-  }
+  /* Numeração "Pergunta X de N" automática */
+  var qnums = document.querySelectorAll(".q-num");
+  [].forEach.call(qnums, function(el, k){ el.textContent = "Pergunta " + (k + 1) + " de " + qnums.length + (k === qnums.length - 1 ? " · Última" : ""); });
 
-  /* ---------- Botões "continuar" ---------- */
+  document.querySelectorAll("[data-next]").forEach(function(b){ b.addEventListener("click", function(){ if (!b.disabled) next(); }); });
+  back.addEventListener("click", function(){ if (hist.length) show(hist.pop(), true); });
 
-  document.querySelectorAll("[data-next]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var required = btn.getAttribute("data-requires");
-      if (required && !(answers[required] && answers[required].length)) return;
-      nextStep();
+  document.querySelectorAll(".q-opts").forEach(function(group){
+    var key = group.getAttribute("data-q");
+    group.addEventListener("click", function(e){
+      var o = e.target.closest(".q-opt"); if (!o) return;
+      if (group.hasAttribute("data-multi")){
+        var opts = [].slice.call(group.children), all = opts[opts.length - 1];
+        if (o === all){ var on = !all.classList.contains("selected"); opts.forEach(function(x){ x.classList.toggle("selected", on); }); }
+        else { o.classList.toggle("selected"); all.classList.toggle("selected", opts.slice(0, -1).every(function(x){ return x.classList.contains("selected"); })); }
+        ans[key] = opts.slice(0, -1).filter(function(x){ return x.classList.contains("selected"); }).map(function(x){ return x.getAttribute("data-v"); });
+        document.getElementById("styleNext").disabled = !ans[key].length;
+        document.querySelector("#styleNext small").textContent = ans[key].length ? (ans[key].length === 8 ? "Todos os estilos selecionados" : ans[key].length + (ans[key].length > 1 ? " estilos selecionados" : " estilo selecionado")) : "Escolha pelo menos uma opção";
+        if (window.clarity) clarity("set", "quiz_" + key, ans[key].join(", "));
+        return;
+      }
+      [].forEach.call(group.children, function(x){ x.classList.toggle("selected", x === o); });
+      ans[key] = o.getAttribute("data-v");
+      if (window.clarity) clarity("set", "quiz_" + key, ans[key]);
+      var scr = group.closest(".q-screen"), saved = scr.querySelector(".q-saved");
+      if (saved) scr.classList.add("answered");
+      setTimeout(next, saved ? 900 : 300);
     });
   });
 
-  /* ---------- Opções ---------- */
+  function runLoading(){
+    var ls = screens[cur].querySelectorAll(".q-ls");
+    [400, 850, 1300, 1750, 2200].forEach(function(t, k){ setTimeout(function(){ ls[k].classList.add("show"); }, t); });
+    setTimeout(showResult, 3000);
+  }
 
-  document.querySelectorAll(".options").forEach(function (group) {
-    var name = group.getAttribute("data-name");
-    var multiple = group.hasAttribute("data-multiple");
-    var locked = false;
+  function showResult(){
+    var g = ans.goal || "presente", p = PROFILES[g];
+    document.getElementById("rType").textContent = p.type;
+    document.getElementById("rHeadline").innerHTML = p.head;
+    document.getElementById("rSub").textContent = p.sub;
+    var est = ans.estilo || [];
+    var rows = [
+      ["Sua primeira peça", FIRST[g]],
+      ["Peças que você vai aprender", est.length === 8 ? "Todos os estilos do curso" : (est.length ? est.join(", ") : "Quadros, flores, nomes e muito mais")],
+      ["Sua conquista", DESEJO[ans.desejo || "renda"]],
+      ["Seu ritmo", TIME[ans.time || "20"]],
+      ["Seu prazo", WHEN[ans.when || "logo"]],
+      ["Seu método", "Videoaulas passo a passo + moldes impressos"]
+    ];
+    document.getElementById("rPlan").innerHTML = rows.map(function(r){ return '<li><svg class="ic"><use href="#i-check"/></svg><span><b>' + r[0] + ':</b> ' + r[1] + '</span></li>'; }).join("");
+    document.getElementById("quizPhase").style.display = "none";
+    document.getElementById("resultPhase").style.display = "block";
+    document.body.classList.add("result");
+    window.scrollTo(0, 0);
+    if (window.clarity) clarity("event", "quiz_result");
+  }
 
-    group.querySelectorAll(".option").forEach(function (option) {
-      option.addEventListener("click", function () {
-        var label = option.querySelector(".option-label").textContent.trim();
+  /* Checkout + repasse das UTMs */
+  document.querySelectorAll("[data-checkout]").forEach(function(a){ a.href = CHECKOUT; a.target = "_blank"; a.rel = "noopener"; });
+  document.addEventListener("click", function(e){
+    var el = e.target.closest && e.target.closest("a[data-checkout]"); if (!el) return;
+    var qs = location.search.replace(/^\?/, "");
+    var href = el.getAttribute("href") || "";
+    if (!qs || href.indexOf("utm_") > -1 || href.indexOf(qs) > -1) return;
+    el.setAttribute("href", href + (href.indexOf("?") > -1 ? "&" : "?") + qs);
+    if (window.clarity) clarity("event", "checkout_click");
+  }, true);
 
-        if (multiple) {
-          option.classList.toggle("active");
-          answers[name] = Array.prototype.map.call(group.querySelectorAll(".option.active .option-label"), function (el) {
-            return el.textContent.trim();
-          });
-          return;
-        }
+  stars();
 
-        if (locked) return;
-        locked = true;
-        group.querySelectorAll(".option.active").forEach(function (el) { el.classList.remove("active"); });
-        option.classList.add("active");
-        answers[name] = [label];
-        setTimeout(function () {
-          locked = false;
-          nextStep();
-        }, 300);
-      });
+  document.getElementById("moreTests").addEventListener("click", function(){ document.getElementById("tests").classList.remove("collapsed"); this.remove(); });
+
+  var d = new Date();
+  var dias = ["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"];
+  var meses = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  document.querySelectorAll("[data-today]").forEach(function(el){ el.textContent = dias[d.getDay()] + ", " + d.getDate() + " de " + meses[d.getMonth()]; });
+  document.getElementById("year").textContent = d.getFullYear();
+
+  var timers = ["timer","timer2","timer3"].map(function(id){ return document.getElementById(id); });
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function tick(){
+    var now = new Date(), end = new Date(now); end.setHours(24,0,0,0);
+    var s = Math.max(0, Math.floor((end - now) / 1000));
+    var t = pad(Math.floor(s/3600)) + ":" + pad(Math.floor(s%3600/60)) + ":" + pad(s%60);
+    timers.forEach(function(el){ el.textContent = t; });
+  }
+  tick(); setInterval(tick, 1000);
+
+  var sticky = document.getElementById("sticky"), hero = document.querySelector(".result-hero"), offer = document.getElementById("oferta");
+  addEventListener("scroll", function(){
+    if (!document.body.classList.contains("result")) return;
+    var pastHero = window.scrollY > hero.offsetTop + hero.offsetHeight - 100;
+    var r = offer.getBoundingClientRect(), inOffer = r.top < innerHeight && r.bottom > 0;
+    sticky.classList.toggle("show", pastHero && !inOffer);
+  }, {passive:true});
+
+  /* Galeria */
+  var half = Math.ceil(GALLERY.length / 2);
+  var rows = [GALLERY.slice(0, half), GALLERY.slice(half)];
+  ["mq1","mq2"].forEach(function(id, r){
+    var box = document.getElementById(id), track = box.firstElementChild, items = rows[r], offset = r === 0 ? 0 : half;
+    var seq = []; while (seq.length < 8) seq = seq.concat(items.map(function(it, j){ return {it: it, idx: offset + j}; }));
+    seq.concat(seq).forEach(function(s){
+      var f = document.createElement("figure"); f.className = "mq-item";
+      f.innerHTML = '<img src="' + s.it.src + '" alt="' + s.it.label + ' em Quilling" width="540" height="675" loading="lazy" decoding="async"><figcaption>' + s.it.label + '</figcaption>';
+      f.addEventListener("click", function(){ openLb(s.idx); });
+      track.appendChild(f);
     });
+    track.style.setProperty("--dur", (seq.length * 6) + "s");
+    box.addEventListener("touchstart", function(){ box.classList.add("hold"); }, {passive:true});
+    box.addEventListener("touchend", function(){ setTimeout(function(){ box.classList.remove("hold"); }, 1500); }, {passive:true});
   });
 
-  /* ---------- Etapa de carregamento ---------- */
-
-  function startLoading(step) {
-    var seconds = parseFloat(step.getAttribute("data-loading")) || 7;
-    var fill = document.getElementById("loadingFill");
-    var percent = document.getElementById("loadingPercent");
-    var start = null;
-    var phraseEl = step.querySelector("[data-phrases]");
-    var phrases = phraseEl ? phraseEl.getAttribute("data-phrases").split("|") : [];
-
-    function tick(now) {
-      if (start === null) start = now;
-      var p = Math.min((now - start) / (seconds * 1000), 1);
-      var value = Math.round(p * 100);
-      fill.style.width = value + "%";
-      percent.textContent = value + "%";
-      if (phrases.length) {
-        var phrase = phrases[Math.min(Math.floor(p * phrases.length), phrases.length - 1)];
-        if (phraseEl.textContent !== phrase) phraseEl.textContent = phrase;
-      }
-      if (p < 1) requestAnimationFrame(tick);
-      else nextStep();
-    }
-    requestAnimationFrame(tick);
+  var lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg"), lbI = 0;
+  function showLb(i){
+    lbI = (i + GALLERY.length) % GALLERY.length; var it = GALLERY[lbI];
+    lbImg.src = it.src; lbImg.alt = it.label;
+    document.getElementById("lbCap").textContent = it.label;
+    document.getElementById("lbCount").textContent = (lbI + 1) + " / " + GALLERY.length;
   }
-
-  /* ---------- Sliders (depoimentos e carrossel) ---------- */
-
-  function initSliders(scope) {
-    scope.querySelectorAll("[data-slider]").forEach(function (el) {
-      if (!el._slider) el._slider = createSlider(el);
-    });
-  }
-
-  function createSlider(root) {
-    var track = root.querySelector(".slider-track");
-    var viewport = root.querySelector(".slider-viewport") || root;
-    var originals = Array.prototype.slice.call(track.children);
-    var count = originals.length;
-    var autoplay = parseInt(root.getAttribute("data-autoplay"), 10) || 3000;
-    var dotsTrack = root.querySelector(".slider-dots-track");
-    var index = count; // primeiro slide real (depois dos clones)
-    var timer = null;
-    var dots = [];
-
-    // clones antes e depois para o loop infinito
-    originals.forEach(function (slide) { track.appendChild(slide.cloneNode(true)); });
-    originals.slice().reverse().forEach(function (slide) { track.insertBefore(slide.cloneNode(true), track.firstChild); });
-
-    if (dotsTrack) {
-      for (var i = 0; i < count; i++) {
-        var dot = document.createElement("span");
-        dotsTrack.appendChild(dot);
-        dots.push(dot);
-      }
-    }
-
-    function stepSize() {
-      var slide = track.children[0];
-      return slide.getBoundingClientRect().width + 8;
-    }
-
-    function offsetFor(i) {
-      var slideWidth = stepSize() - 8;
-      return (viewport.clientWidth - slideWidth) / 2 - i * stepSize();
-    }
-
-    function place(animate, extra) {
-      track.style.transition = animate ? "transform .3s ease" : "none";
-      track.style.transform = "translate3d(" + (offsetFor(index) + (extra || 0)) + "px,0,0)";
-      updateDots();
-    }
-
-    function updateDots() {
-      if (!dots.length) return;
-      var real = ((index % count) + count) % count;
-      dots.forEach(function (dot, i) {
-        var d = Math.abs(i - real);
-        dot.className = d === 0 ? "on" : d === 1 ? "near" : d === 2 ? "far" : "";
-      });
-      // mantém o ponto ativo no centro da janela de 80px
-      dotsTrack.style.transform = "translateX(" + (32 - real * 16) + "px)";
-    }
-
-    function go(delta) {
-      index += delta;
-      place(true);
-    }
-
-    track.addEventListener("transitionend", function (e) {
-      if (e.target !== track) return;
-      if (index >= count * 2) { index -= count; place(false); }
-      else if (index < count) { index += count; place(false); }
-    });
-
-    function play() {
-      stop();
-      timer = setInterval(function () {
-        if (root.offsetParent !== null) go(1);
-      }, autoplay);
-    }
-
-    function stop() {
-      if (timer) clearInterval(timer);
-      timer = null;
-    }
-
-    // arrastar
-    var startX = 0, startY = 0, dx = 0, dragging = false, decided = false, horizontal = false;
-
-    root.addEventListener("pointerdown", function (e) {
-      if (e.pointerType === "mouse" && e.button !== 0) return;
-      dragging = true; decided = false; horizontal = false; dx = 0;
-      startX = e.clientX; startY = e.clientY;
-      stop();
-    });
-
-    window.addEventListener("pointermove", function (e) {
-      if (!dragging) return;
-      dx = e.clientX - startX;
-      var dy = e.clientY - startY;
-      if (!decided && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) {
-        decided = true;
-        horizontal = Math.abs(dx) > Math.abs(dy);
-      }
-      if (horizontal) place(false, dx);
-    });
-
-    function release() {
-      if (!dragging) return;
-      dragging = false;
-      if (horizontal && Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
-      else place(true);
-      play();
-    }
-
-    window.addEventListener("pointerup", release);
-    window.addEventListener("pointercancel", release);
-    window.addEventListener("resize", function () { place(false); });
-
-    place(false);
-    play();
-    return { go: go };
-  }
-
-  /* ---------- FAQ ---------- */
-
-  document.querySelectorAll(".faq-question").forEach(function (button) {
-    button.addEventListener("click", function () {
-      var item = button.parentElement;
-      var wasOpen = item.classList.contains("open");
-      item.parentElement.querySelectorAll(".faq-item.open").forEach(function (el) { el.classList.remove("open"); });
-      if (!wasOpen) item.classList.add("open");
-    });
+  function openLb(i){ showLb(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+  function closeLb(){ lb.classList.remove("open"); document.body.style.overflow = ""; }
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  document.getElementById("lbCta").addEventListener("click", closeLb);
+  document.getElementById("lbPrev").addEventListener("click", function(){ showLb(lbI - 1); });
+  document.getElementById("lbNext").addEventListener("click", function(){ showLb(lbI + 1); });
+  lb.addEventListener("click", function(e){ if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", function(e){
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLb(); if (e.key === "ArrowLeft") showLb(lbI - 1); if (e.key === "ArrowRight") showLb(lbI + 1);
   });
-
-  /* ---------- Botão fixo da oferta ---------- */
-
-  function watchFixedCta() {
-    var cta = document.getElementById("fixedCta");
-    var price = document.getElementById("price");
-    if (!cta || !price || cta._watching) return;
-    cta._watching = true;
-
-    if (!("IntersectionObserver" in window)) { cta.hidden = false; return; }
-    var observer = new IntersectionObserver(function (entries) {
-      if (entries.some(function (entry) { return entry.isIntersecting; })) {
-        cta.hidden = false;
-        observer.disconnect();
-      }
-    });
-    observer.observe(price);
-  }
-
-  // repassa os parâmetros da URL (UTMs) para todos os botões de checkout
-  document.querySelectorAll(".checkout-link").forEach(function (checkout) {
-    checkout.addEventListener("click", function () {
-      var query = window.location.search.replace("?", "");
-      if (query && checkout.href.indexOf("utm_") === -1 && checkout.href.indexOf(query) === -1) {
-        checkout.href += (checkout.href.indexOf("?") > -1 ? "&" : "?") + query;
-      }
-    });
-  });
-
-  /* ---------- Back redirect ---------- */
-
-  var backRedirectOn = false;
-
-  function setBackRedirect(url) {
-    if (backRedirectOn) return;
-    backRedirectOn = true;
-    var target = url.trim() + (url.indexOf("?") > 0 ? "&" : "?") + document.location.search.replace("?", "").toString();
-
-    history.pushState({}, "", location.href);
-    history.pushState({}, "", location.href);
-    history.pushState({}, "", location.href);
-
-    window.addEventListener("popstate", function () {
-      setTimeout(function () {
-        location.href = target;
-      }, 1);
-    });
-  }
-
-  /* ---------- Início ---------- */
-
-  updateProgress();
-  steps[0].classList.add("visible");
-  onEnter(steps[0]);
+  var tx = null;
+  lb.addEventListener("touchstart", function(e){ tx = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener("touchend", function(e){
+    if (tx === null) return; var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 40) showLb(lbI + (dx < 0 ? 1 : -1));
+  }, {passive:true});
 })();
 </script>
-
-
 </body>
 </html>
